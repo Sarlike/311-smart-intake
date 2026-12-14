@@ -1,0 +1,214 @@
+case_id,text,zip,address,expected_id,acceptable_ids,no_fit_reason,resident_knows,tempts_invention,style,expected_label,acceptable_labels
+t001,UPSTAIRS NEIGHBORS BLASTING MUSIC AGAIN AT 2AM. EVERY WEEKEND.,11229,,o001,,,It's inside the apartment above mine.,false,short_angry,Noise - Residential|Loud Music/Party,
+t002,"So I've lived here 6 years and never had a problem but the new people next door have parties every single friday with a DJ and it goes til 4 in the morning, my kids can't sleep, I tried knocking, nothing",10466,E 233rd St,o001,,,,false,rambling,Noise - Residential|Loud Music/Party,
+t003,neighbr above keeps banging and pounding like they moving furnture every nite at midnite,11226,Flatbush Ave,o006,,,,false,misspelled,Noise - Residential|Banging/Pounding,
+t004,"In the building, apartment over me, people are make very loud sound of hammer all night time. I cannot sleep please help.",11368,,o006,,,,true,non_native,Noise - Residential|Banging/Pounding,
+t005,"Loud party with music in the street outside my building, people with speakers on the sidewalk.",10025,W 104th St,o005,o082,,,false,plain,Noise - Street/Sidewalk|Loud Music/Party,Noise - Park|Loud Music/Party
+t006,Bar on the corner has music so loud my windows shake. 1am on a tuesday!!,11211,Bedford Ave,o014,,,,false,short_angry,Noise - Commercial|Loud Music/Party,
+t007,A group of people stand outside the building yelling and talking loudly every night until 3 am.,10003,St Marks Pl,o020,,,,false,plain,Noise - Street/Sidewalk|Loud Talking,
+t008,car parkd outside with the radio bumpin bass for 2 hours stright,10462,,o034,,,,true,misspelled,Noise - Vehicle|Car/Truck Music,
+t009,Someone keeps honking their car horn outside for 20 minutes waiting for a pickup.,11234,Avenue U,o052,,,,false,plain,Noise - Vehicle|Car/Truck Horn,
+t010,"There is a construction site across from my apartment and they start drilling and using heavy machines at 5:30 in the morning on Saturdays, which I'm pretty sure is not allowed, it's been going on for a month",10001,W 29th St,o098,,,,false,rambling,Noise|Construction,
+t011,"Dog in the next house is barking all the day, from morning to night, owner is not home.",11373,,o198,,,,true,non_native,Noise|Dog,
+t012,car alarm going off for an HOUR on my block,10314,Victory Blvd,o217,,,,false,short_angry,Noise|Alarm,
+t013,The restaurant downstairs has a rooftop ventilation unit that hums loudly all night.,11201,Court St,o264,,,,false,plain,Noise|Air Conditioner/Ventilation,
+t014,ice cream truk plays the same jingle for 40 min parked on my corner every evning,11215,,o487,,,,true,misspelled,Noise|Ice Cream Truck,
+t015,Large group playing loud music with speakers in the park late at night.,10025,Riverside Park,o082,,,,false,plain,Noise - Park|Loud Music/Party,
+t016,"Helicopter is flying very low over my house again and again, too much noise.",11432,Hillside Ave,o055,,,,false,non_native,Noise - Helicopter|Other,
+t017,"Okay so the people downstairs watch TV with the volume all the way up, I can hear every word of their shows through the floor, it's not music or a party, just TV, every night",10031,,o091,,,,true,rambling,Noise - Residential|Loud Television,
+t018,Jackhammering on the street outside since 6am.,11104,Queens Blvd,o348,,,,false,plain,Noise|Jackhammer,
+t019,Trucks idling with engines running outside my window all night. fumes and noise,10456,Grand Concourse,o066,o244,,,false,short_angry,Noise - Vehicle|Engine Idling,Air Quality|Vehicle Idling Odor
+t020,"In the church next to me, people talk very loud outside in the night, every week.",11368,Roosevelt Ave,o187,,,,false,non_native,Noise - House of Worship|Loud Talking,
+t021,Fireworks being set off in the street every night this week.,10466,,o060,,,,true,plain,Illegal Fireworks|N/A,
+t022,NO HEAT IN THE WHOLE BUILDING. ITS 30 DEGREES OUT. 3RD DAY.,10456,Grand Concourse,o002,,,Nobody in the building has heat.,false,short_angry,HEAT/HOT WATER|ENTIRE BUILDING,
+t023,"My apartment is very cold, there is no heat coming from radiator, but my neighbors they have heat.",10031,,o008,,,Only my apartment.,true,non_native,HEAT/HOT WATER|APARTMENT ONLY,
+t024,"no hot water for 2 days in my apt, landlord not answring",11226,Church Ave,o008,o002,,Just my apartment as far as I know.,false,misspelled,HEAT/HOT WATER|APARTMENT ONLY,HEAT/HOT WATER|ENTIRE BUILDING
+t025,There are cockroaches and mice all over my apartment and the landlord won't send an exterminator.,10462,Parkchester,o011,,,,false,plain,UNSANITARY CONDITION|PESTS,
+t026,"There is black mold growing on the bathroom ceiling and around the window, it keeps coming back no matter how much I clean it, my son has asthma, the landlord just paints over it",11207,,o019,,,,true,rambling,UNSANITARY CONDITION|MOLD,
+t027,"paint peeling off the walls in my kitchen and bedrom, big chunks falling",10466,,o024,,,,true,misspelled,PAINT/PLASTER|WALL,
+t028,The ceiling in my living room has a big crack and plaster is falling down.,11221,Myrtle Ave,o027,,,,false,plain,PAINT/PLASTER|CEILING,
+t029,"The floor of my apartment is broken, some wood is up, my child can fall.",11373,,o028,,,,true,non_native,FLOORING/STAIRS|FLOOR,
+t030,front door of my apartment doesnt lock. landlord ignoring me for weeks,10025,Amsterdam Ave,o030,,,,false,short_angry,DOOR/WINDOW|DOOR,
+t031,Water is pouring through my ceiling from the apartment above.,10031,W 145th St,o037,,,,false,plain,WATER LEAK|HEAVY FLOW,
+t032,theres a slow drip from the cieling in the bathroom for weeks now,11226,,o042,o089,,,true,misspelled,WATER LEAK|SLOW LEAK,WATER LEAK|DAMP SPOT
+t033,"My kitchen sink is clogged and the faucet leaks, super won't fix it.",10462,Westchester Ave,o040,,,,false,plain,PLUMBING|BASIN/SINK,
+t034,"Toilet in my apartment not flushing for one week, landlord say he come but not come.",11368,,o062,,,,true,non_native,PLUMBING|TOILET,
+t035,No water coming out of any tap in my apartment.,10466,Bronxwood Ave,o031,,,"Just my apartment, the street hydrants are fine.",false,plain,PLUMBING|WATER SUPPLY,
+t036,gas stove doesn't work for a month. can't cook. landlord says wait,11211,Grand St,o053,,,,false,short_angry,APPLIANCE|ELECTRIC/GAS RANGE,
+t037,"The intercom and buzzer in my building have been broken for months, delivery people can't reach me.",10025,W 108th St,o061,,,,false,plain,GENERAL|BELL/BUZZER/INTERCOM,
+t038,"elevater in my building been broken for 2 weeks, i live on 12th floor, only one elevater",11234,,o056,,,,true,misspelled,Elevator|Elevator - Single Device On Property/No Alternate Service,
+t039,"My refrigerator stopped working last week and all my food spoiled, the landlord owns the fridge and he keeps saying he'll send someone but nobody came",10031,,o067,,,,true,rambling,APPLIANCE|REFRIGERATOR,
+t040,"The whole building lost power, the hallway lights and apartments are dark.",11207,Pennsylvania Ave,o072,,,,false,plain,ELECTRIC|POWER OUTAGE,
+t041,In my apartment the smoke detector is not working and the landlord does not put new one.,10456,,o113,,,,true,non_native,SAFETY|SMOKE DETECTOR,
+t042,The landlord is storing garbage bags in the building's basement hallway and it smells.,10462,,o036,,,,true,plain,UNSANITARY CONDITION|GARBAGE/RECYCLING STORAGE,
+t043,radiator in my bedrom is leaking water and making loud banging,11226,Nostrand Ave,o104,,,,false,misspelled,PLUMBING|RADIATOR,
+t044,Sewage is backing up into the basement of my apartment building.,10466,,o124,o173,,,true,plain,UNSANITARY CONDITION|SEWAGE,Sewer Maintenance|Backup
+t045,SOMEONE BLOCKING MY DRIVEWAY AGAIN. CANT GET MY CAR OUT.,11229,Avenue X,o007,,,I can't get my car out at all.,false,short_angry,Blocked Driveway|No Access,
+t046,"A car is parked partly across my driveway, I can squeeze out but barely.",11234,E 56th St,o015,,,,false,plain,Blocked Driveway|Partial Access,
+t047,car parked rite in front of the fire hydrant all day,10466,,o003,,,,true,misspelled,Illegal Parking|Blocked Hydrant,
+t048,A delivery truck is double parked and blocking the whole lane of traffic.,11201,Atlantic Ave,o023,,,,false,plain,Illegal Parking|Double Parked Blocking Traffic,
+t049,"Car is park on the sidewalk, people with stroller cannot pass.",11368,37th Ave,o009,,,,false,non_native,Illegal Parking|Blocked Sidewalk,
+t050,cars parked in the bike lane AGAIN. had to swerve into traffic,11211,Kent Ave,o038,,,,false,short_angry,Illegal Parking|Blocked Bike Lane,
+t051,"A car has been parked on my street for 3 months, flat tires, covered in dust, has plates.",10314,Forest Ave,o010,o018,,,false,plain,Abandoned Vehicle|With License Plate,Derelict Vehicles|Derelict Vehicles
+t052,"There's this old van with no plates and broken windows that's been sitting on our block forever, I think since the summer, people dump trash in it now",10462,,o018,o010,,,true,rambling,Derelict Vehicles|Derelict Vehicles,Abandoned Vehicle|With License Plate
+t053,Commercial trucks are parked overnight on the residential street every night.,11229,Kings Hwy,o017,o137,,,false,plain,Illegal Parking|Commercial Overnight Parking,Illegal Parking|Overnight Commercial Storage
+t054,car with a fake paper licence plate parked here for weeks,10001,,o092,,,,true,misspelled,Illegal Parking|Paper License Plates,
+t055,"A car is parked in the crosswalk at the corner, people must walk in the street.",11432,,o021,,,,true,non_native,Illegal Parking|Blocked Crosswalk,
+t056,Someone is using a placard to park in a no-parking zone every day.,10003,3rd Ave,o032,,,,false,plain,Illegal Parking|Parking Permit Improper Use,
+t057,license plate covered with a plastic cover so cameras cant read it. parked on my street,11104,,o057,,,,true,short_angry,Illegal Parking|License Plate Obscured,
+t058,MTA buses park and idle for an hour at a non-bus stop on our block.,10456,E 161st St,o110,,,,false,plain,Illegal Parking|Unauthorized Bus Layover,
+t059,Cars drag racing on our avenue every Saturday night.,11234,Flatlands Ave,o200,,,,false,plain,Traffic|Drag Racing,
+t060,"cars speeding down my street every day, kids play here, somebody gonna get hurt",10314,,o133,,,,true,misspelled,Traffic|Chronic Speeding,
+t061,Large trucks keep driving down our residential side street which isn't a truck route.,11211,Metropolitan Ave,o120,,,,false,plain,Traffic|Truck Route Violation,
+t062,"HUGE pothole on Ocean Ave, already blew out my tire",11229,Ocean Ave,o013,,,,false,short_angry,Street Condition|Pothole,
+t063,"big hole in the rode in front of my house, cars swerve around it",10466,,o013,,,,true,misspelled,Street Condition|Pothole,
+t064,"On the road there is a deep hole, water inside, cars go in it.",11368,Junction Blvd,o013,,,,false,non_native,Street Condition|Pothole,
+t065,The street surface is cracked and rough all along my block.,11234,,o125,o451,,,true,plain,"Street Condition|Rough, Pitted or Cracked Roads",Street Condition|Wear & Tear
+t066,"Part of the road near the curb looks like it's sinking, there's a hole opening up under the asphalt and it gets bigger every week, I'm worried a car will fall in",10314,Richmond Ave,o054,,,,false,rambling,Street Condition|Cave-in,
+t067,A steel plate in the road bangs loudly every time a car drives over it.,11201,Henry St,o152,,,,false,plain,Street Condition|Plate Condition - Noisy,
+t068,"the road was dug up and patched badly, now theres a bump and a dip where they fixed it",10003,,o119,,,,true,misspelled,Street Condition|Failed Street Repair,
+t069,The lane lines on our street are completely faded and nobody can see them.,11104,Skillman Ave,o325,,,,false,plain,Street Condition|Line/Marking - Faded,
+t070,Pothole on the Grand Central Parkway near the exit.,11432,,o156,,,,true,plain,Highway Condition|Pothole - Highway,
+t071,street light out on my block for 3 weeks. dark and dangerous,10025,W 110th St,o026,,,Just one light.,false,short_angry,Street Light Condition|Street Light Out,
+t072,"On my street all the lights are off, many of them, very dark at night.",10462,,o252,o026,,,true,non_native,Street Light Condition|Multiple Street Lights Out,Street Light Condition|Street Light Out
+t073,"A street light has been on all day long, in daylight.",11229,Emmons Ave,o351,,,,false,plain,Street Light Condition|Street Light Dayburning,
+t074,a lamppost got hit by a car and is lying on the sidewalk,11211,,o338,,,,true,misspelled,Street Light Condition|Lamppost Knocked Down,
+t075,The traffic lights at the intersection are all out and cars are confused.,10456,Jerome Ave,o029,o111,,The whole signal at the intersection is dead.,false,plain,Traffic Signal Condition|Controller,Traffic Signal Condition|Veh Signal Lamp
+t076,walk signal at the crosswalk never turns on. people have to guess,11104,48th St,o103,o279,,,false,short_angry,Traffic Signal Condition|Pedestrian Signal,Traffic Signal Condition|Ped Lamp
+t077,One of the red lights on the traffic signal is burnt out.,10001,,o111,,,,true,plain,Traffic Signal Condition|Veh Signal Lamp,
+t078,"The sidewalk in front of the building is broken and lifted, people trip on it.",11215,7th Ave,o063,o064,,Not caused by a tree.,false,plain,Sidewalk Condition|Broken Sidewalk,Root/Sewer/Sidewalk Condition|Trees and Sidewalks Program
+t079,"the roots from the city tree in front of my house pushed the sidewalk up and it's cracked in like four places, my mom tripped last week, it's the city's tree so I think the city fixes it",11234,,o064,o063,,,true,rambling,Root/Sewer/Sidewalk Condition|Trees and Sidewalks Program,Sidewalk Condition|Broken Sidewalk
+t080,"The curb in front of my building is broken, big pieces missing.",11368,,o097,,,,true,non_native,Curb Condition|Broken Curb,
+t081,The stop sign at the corner is bent over and hard to see.,10003,E 14th St,o292,,,,false,plain,Street Sign - Damaged|Stop,
+t082,no parking sign is missing on our block so people get tickets confused,11226,,o253,,,,true,misspelled,"Street Sign - Missing|No Parking, Standing, Stopping",
+t083,The parking meter on my block is broken and won't take cards or coins.,10025,Broadway,o256,,,,false,plain,Broken Parking Meter|Out of Order,
+t084,Construction company has blocked the whole sidewalk without a walkway.,11201,,o132,,,,true,plain,Sidewalk Condition|Blocked - Construction,
+t085,"construction crew closed the street with no signs, traffic backed up for blocks",10001,8th Ave,o107,,,,false,short_angry,Street Condition|Blocked - Construction,
+t086,"Restaurant put tables on the sidewalk, no space for walking.",11373,,o190,o469,,,true,non_native,Outdoor Dining|Sidewalk Zone Blocked,Obstruction|Sidewalk Display
+t087,An e-scooter has been dumped in the middle of the sidewalk for days.,11211,N 7th St,o387,,,,false,plain,E-Scooter|Improperly Parked or Abandoned,
+t088,The bus stop shelter glass is smashed and there's glass everywhere.,11215,,o410,,,,true,plain,Bus Stop Shelter Complaint|Broken Glass,
+t089,"metal piece sticking out of the curb, my kid cut his leg on it",10462,,o344,o570,,,true,misspelled,Curb Condition|Curb Defect-Metal Protruding,Sidewalk Condition|Metal Protruding - Sign Stump
+t090,trash piled up on the sidewalk for a week. rats everywhere,11207,Broadway,o012,,,,false,short_angry,Dirty Condition|Trash,
+t091,"Someone dumped a mattress, a couch and construction debris on the corner.",10466,,o022,,,,true,plain,Illegal Dumping|Removal Request,
+t092,"Every week a truck comes at night and dumps garbage bags and old tires in the empty lot area by the corner of our street, it's been months, the city cleans it and then it happens again",11234,,o114,,,,true,rambling,Illegal Dumping|Chronic Dumping,
+t093,"garbage wasnt picked up on our block this week, collection day was monday",10314,,o059,,,,true,misspelled,Missed Collection|Trash,
+t094,Our recycling was skipped on pickup day.,11215,5th Ave,o161,o136,,,false,plain,Missed Collection|Recycling - Metal/Glass/Rigid Plastic,Missed Collection|Recycling - Paper
+t095,The brown bin for food scraps was not collected this week.,11432,,o068,,,,true,non_native,Missed Collection|Compost,
+t096,I put out an old dresser for bulk pickup and it was never collected.,10025,,o112,,,,true,plain,Missed Collection|Bulky Trash,
+t097,graffiti all over the building wall overnight,11211,Wythe Ave,o043,,,,false,short_angry,Graffiti|Graffiti,
+t098,"There is dog poop all over the sidewalk on my block, owners don't clean up.",11201,,o141,,,,true,plain,Dirty Condition|Dog Waste,
+t099,used needles on the sidewalk near the playground,10003,,o295,,,,true,misspelled,Dirty Condition|Syringes,
+t100,Snow and ice have not been cleared from the sidewalk in front of a store for days.,11229,Sheepshead Bay Rd,o035,,,,false,plain,Snow or Ice|Sidewalk,
+t101,"The street have much snow, not plowed, cars cannot drive.",10456,,o087,,,,true,non_native,Snow or Ice|Roadway,
+t102,The public trash can on the corner is overflowing.,11104,,o237,,,,true,plain,Litter Basket Complaint|Overflowing,
+t103,theres a dead cat in the street in front of my house,11368,,o118,,,,true,misspelled,Dead Animal|Cat,
+t104,A dead raccoon has been lying on the side of the road for two days.,10314,,o224,,,,true,plain,Dead Animal|Raccoon,
+t105,street vendor selling food blocking the subway entrance,10001,W 34th St,o041,,,,false,short_angry,Vendor Enforcement|Food Vendor,
+t106,Weeds and grass growing over the sidewalk are blocking the way.,11207,,o121,,,,true,plain,Obstruction|Weeds or Grass,
+t107,Broken glass all over the sidewalk outside the bodega.,11226,,o242,,,,true,plain,Dirty Condition|Broken Glass,
+t108,"Neighbor put garbage out on Sunday morning, collection is Tuesday, bags open, animals eat.",10462,,o175,o108,,,true,non_native,Residential Disposal Complaint|Waste Set Out Too Early or Too Late,Residential Disposal Complaint|Trash or Recycling Not Secure
+t109,"A bike has been chained to the sign pole for months, missing wheels and rusted.",11211,,o176,,,,true,plain,Abandoned Bike|Chained to Public Property,
+t110,"the street sweeper never comes on our block, street is filthy",10466,,o158,o100,,,true,misspelled,Street Sweeping Complaint|Street Not Swept,Street Sweeping Complaint|Inadequate Sweeping
+t111,Flyers and posters are glued all over the lampposts on my block.,10003,Avenue A,o109,,,,false,plain,Illegal Posting|Poster or Sign,
+t112,A construction dumpster is blocking half the street and is overflowing.,11215,,o288,o327,,,true,plain,Dumpster Complaint|Blocking Sidewalk or Street,Street Condition|Dumpster - Construction Waste
+t113,FIRE HYDRANT WIDE OPEN AND FLOODING THE STREET,11229,E 19th St,o195,o157,,"Fully open, a lot of water.",false,short_angry,Water Maintenance|Fire Hydrant Running Full,Water Maintenance|Fire Hydrant Running
+t114,"Water is coming from the fire hydrant, small amount, all day.",11368,,o218,o157,,,true,non_native,Water Maintenance|Fire Hydrant Leaking,Water Maintenance|Fire Hydrant Running
+t115,"there's water bubbling up out of the street pavement in the middle of the road and it's been getting worse all morning, the street is like a river now, it's not coming from a hydrant",10466,,o249,,,"It comes out of the road surface, not a hydrant.",true,rambling,Water Maintenance|Water Main Break,
+t116,The street floods every time it rains because the catch basin is clogged with leaves.,10314,,o164,,,,true,plain,Sewer Maintenance|Catch Basin Clogged,
+t117,sewer smell coming from the drain in the street outside my house,11234,,o372,,,,true,misspelled,Sewer Maintenance|Odor,
+t118,"There's no water in my building at all, and the neighbors on the block don't have water either.",11207,,o337,o031,,,true,plain,Water Maintenance|No Water,PLUMBING|WATER SUPPLY
+t119,"Water from my tap is brown color today, not clean.",10456,,o174,,,,true,non_native,Water Maintenance|Dirty Water,
+t120,Water pressure in my apartment has been very low for a week.,11104,,o464,,,,true,plain,Water Maintenance|Low Pressure,
+t121,manhole cover is missing in the street! someone will fall in,10001,W 26th St,o403,,,,false,short_angry,Sewer Maintenance|Manhole Cover Missing,
+t122,The street is flooded after the rain and the water isn't draining.,11201,,o227,o164,,,true,plain,Sewer Maintenance|Flooding on Street,Sewer Maintenance|Catch Basin Clogged
+t123,I'd like to get a free kit to test my apartment's tap water for lead.,10025,,o134,,,,true,plain,Lead|Lead Kit,
+t124,"fire hydrant is broken, cap missing, it was hit by a car",11226,,o330,o399,,,true,misspelled,Water Maintenance|Fire Hydrant Defective,Water Maintenance|Fire Hydrant Leaning/Missing
+t125,Kids opened the fire hydrant to play in the water and it's been running for hours.,11211,,o157,o452,,,true,plain,Water Maintenance|Fire Hydrant Running,Water Conservation|Fire Hydrant
+t126,big branch fell off the street tree and is blocking the sidewalk,10314,Clove Rd,o050,,,It has already fallen.,false,short_angry,Damaged Tree|Branch or Limb Has Fallen Down,
+t127,"Big branch of tree on my street is cracked and hanging, it will fall soon.",11432,,o084,,,,true,non_native,Damaged Tree|Branch Cracked and Will Fall,
+t128,A whole tree fell over in the storm and is lying across the street.,11234,,o088,,,,true,plain,Damaged Tree|Entire Tree Has Fallen Down,
+t129,"the tree in front of my house looks dead, no leaves all summer",10466,,o065,,,,true,misspelled,Dead/Dying Tree|Planted More Than 2 Years Ago,
+t130,Tree branches are hitting my building's windows and roof.,11215,,o080,,,,true,plain,Overgrown Tree/Branches|Hitting Building,
+t131,Tree branches are tangled in the power lines on our block.,10462,,o153,,,,true,plain,Overgrown Tree/Branches|Hitting Power Lines,
+t132,"there's a tree on our corner that leans more every week and the roots are lifting out of the ground, I'm afraid it's going to fall on a car or a person",11201,,o127,,,,true,rambling,Damaged Tree|Tree Leaning/Uprooted,
+t133,In the park the bench and the fence are broken.,10025,Riverside Park,o073,,,,false,non_native,Maintenance or Facility|Structure - Outdoors,
+t134,The park is full of litter and the garbage cans haven't been emptied.,10003,Tompkins Square Park,o105,,,,false,plain,Maintenance or Facility|Garbage or Litter,
+t135,"people let there dogs off leash in the park all the time, one jumped on my kid",11211,McCarren Park,o146,,,,false,misspelled,Animal in a Park|Dog Off Leash,
+t136,I'd like the city to plant a tree in front of my house.,11104,,o297,,,,true,plain,New Tree Request|For One Address,
+t137,RATS running all over the sidewalk and in the trash bags,11207,,o039,,,,true,short_angry,Rodent|Rat Sighting,
+t138,There's an empty lot full of garbage that's attracting rats.,10466,,o094,o219,,,true,plain,Rodent|Condition Attracting Rodents,Lot Condition|Trash
+t139,I see rat holes and rat droppings in the backyard of the building.,11373,,o150,,,,true,non_native,Rodent|Signs of Rodents,
+t140,"People are smoking inside the lobby of my building, which is smoke-free.",10001,,o086,,,,true,plain,Smoking or Vaping|Allowed in Smoke Free Area,
+t141,"restaurant on my block has roaches you can see from the window, and trash in the back",10003,,o122,,,,true,misspelled,Food Establishment|Rodents/Insects/Garbage,
+t142,"I got sick after eating at a restaurant last night, so did my friend.",11226,,o165,,,,true,plain,Food Poisoning|1 or 2,
+t143,"my neighbor keeps a dog chained up in the backyard all day and night with no food and the dog is really skinny and cries all the time, I think it's being neglected",10462,,o099,o412,,,true,rambling,Animal-Abuse|Neglected,Animal-Abuse|Chained
+t144,Pigeons are nesting on the building next door and there is pigeon waste all over our stoop.,11234,,o204,,,,true,plain,Unsanitary Pigeon Condition|Pigeon Waste,
+t145,There are very many mosquitoes in my area because of standing water.,11368,,o377,o415,,,true,non_native,Mosquitoes|Large Number of Mosquitoes,Standing Water|Other - Explain Below
+t146,"Strong chemical smell in my apartment building hallway, like paint thinner.",10025,,o138,,,,true,plain,Indoor Air Quality|Chemical Vapors/Gases/Odors,
+t147,My neighbor is converting their basement into apartments without permits.,11229,,o048,,,,true,plain,Building/Use|Illegal Conversion Of Residential Building/Space,
+t148,"construction next door with no permit posted, workin on weekends",11207,,o070,o095,,,true,misspelled,General Construction/Plumbing|Building Permit - None,Real Time Enforcement|Work Without A Permit - Occupied Multiple Dwelling
+t149,"the scaffolding around the building on my block has been up for two years and part of it is broken and hanging, I think it's dangerous for people walking under it",10001,,o117,,,,true,rambling,General Construction/Plumbing|Sidewalk Shed/Pipe Scafford - Inadequate Defective/None,
+t150,The building next door is shaking when they work and my walls are cracking.,11215,,o131,,,,true,plain,General Construction/Plumbing|Building Shaking/Vibrating/Structural Stability,
+t151,"The boiler in building not working, no heat and no hot water for all people.",10456,,o002,o128,,,true,non_native,HEAT/HOT WATER|ENTIRE BUILDING,Boilers|Boiler - Defective/Inoperative/No Permit
+t152,People are using drugs openly on the stoop of the building next to mine.,10003,,o047,,,,true,plain,Drug Activity|Use Outside,
+t153,people drinking beer in the street every night making a mess,10466,,o123,,,,true,short_angry,Drinking|In Public,
+t154,A homeless encampment with tents has set up under the overpass.,11201,,o016,,,,true,plain,Encampment|N/A,
+t155,"A man is sleeping on the street in the cold, he need help, not dangerous.",10001,,o033,o076,,,true,non_native,Homeless Person Assistance|Non-Chronic,Homeless Person Assistance|Chronic
+t156,somebody keeps trespassing in our building's backyard at night,11211,,o081,,,,true,misspelled,Non-Emergency Police Matter|Trespassing,
+t157,People are aggressively panhandling at the subway entrance every morning.,10462,,o058,,,,true,plain,Panhandling|N/A,
+t158,Someone keeps urinating in our building's doorway at night.,10003,,o214,,,,true,plain,Urinating in Public|N/A,
+t159,uber driver nearly hit me in the crosswalk and cursed at me,10001,,o051,,,,true,short_angry,For Hire Vehicle Complaint|Driver Complaint - Non Passenger,
+t160,My taxi driver refused to take me to Brooklyn and was rude.,11104,,o090,,,,true,plain,Taxi Complaint|Driver Complaint - Passenger,
+t161,I forget my phone in a yellow taxi yesterday night.,11432,,o192,,,,true,non_native,Lost Property|Electronics/Phones,
+t162,A tow truck company towed my car from a private lot and charged way more than allowed.,11207,,o186,,,,true,plain,Consumer Complaint|Tow Truck Company,
+t163,the bodega overcharged me and wont give a receipt,11226,,o222,,,,true,misspelled,"Consumer Complaint|Bodega, Deli, or Convenience Store",
+t164,A store is selling cannabis without a license on my block.,10025,,o251,,,,true,plain,Cannabis Retailer|Unlicensed,
+t165,"There's a big pothole on my corner and also the street light above it has been out, so at night you can't even see the hole.",11229,Avenue Z,o013,o026,,The pothole is the main problem.,false,multi_issue,Street Condition|Pothole,Street Light Condition|Street Light Out
+t166,Garbage hasn't been picked up in two weeks and now there are rats all over the bags.,10466,,o059,o039;o012,,,true,multi_issue,Missed Collection|Trash,Rodent|Rat Sighting;Dirty Condition|Trash
+t167,"No heat in my apartment and the windows don't close properly, cold air comes in.",10031,,o008,o046,,Only my apartment has no heat.,true,multi_issue,HEAT/HOT WATER|APARTMENT ONLY,DOOR/WINDOW|WINDOW FRAME
+t168,Cars park in the bike lane all day and one is blocking the hydrant too.,11211,Berry St,o038,o003,,,false,multi_issue,Illegal Parking|Blocked Bike Lane,Illegal Parking|Blocked Hydrant
+t169,Neighbors play loud music and leave their trash in the hallway.,11368,,o001,o036,,,true,multi_issue,Noise - Residential|Loud Music/Party,UNSANITARY CONDITION|GARBAGE/RECYCLING STORAGE
+t170,A tree fell on the sidewalk in the storm and broke the sidewalk slabs.,10314,,o088,o063,,,true,multi_issue,Damaged Tree|Entire Tree Has Fallen Down,Sidewalk Condition|Broken Sidewalk
+t171,Water leaking from my ceiling and now there's mold and the paint is peeling.,11234,,o042,o019;o027,,,true,multi_issue,WATER LEAK|SLOW LEAK,UNSANITARY CONDITION|MOLD;PAINT/PLASTER|CEILING
+t172,"Abandoned car on the block, people dump garbage around it.",10456,,o018,o010;o022,,,true,multi_issue,Derelict Vehicles|Derelict Vehicles,Abandoned Vehicle|With License Plate;Illegal Dumping|Removal Request
+t173,Construction next door starts at 6am and they dumped debris on our sidewalk.,11226,,o098,o247,,,true,multi_issue,Noise|Construction,General Construction/Plumbing|Debris - Excessive
+t174,The street light is out and the traffic light at the corner is also flashing.,11201,,o026,o029,,,true,multi_issue,Street Light Condition|Street Light Out,Traffic Signal Condition|Controller
+t175,Bar's music is loud and their customers smoke and shout outside until 4am.,10003,,o014,o020,,,true,multi_issue,Noise - Commercial|Loud Music/Party,Noise - Street/Sidewalk|Loud Talking
+t176,"The catch basin is clogged so the street floods, and the water smells like sewage.",11104,,o164,o227;o372,,,true,multi_issue,Sewer Maintenance|Catch Basin Clogged,Sewer Maintenance|Flooding on Street;Sewer Maintenance|Odor
+t177,"Pests in my apartment, plus the kitchen faucet is leaking.",10025,,o011,o040,,,true,multi_issue,UNSANITARY CONDITION|PESTS,PLUMBING|BASIN/SINK
+t178,Illegal dumping on the corner and the dumped stuff is blocking the sidewalk.,11207,,o022,,,,true,multi_issue,Illegal Dumping|Removal Request,
+t179,Dog barking all day next door and the owner leaves dog poop in the yard which smells.,10462,,o198,o203,,,true,multi_issue,Noise|Dog,Unsanitary Animal Pvt Property|Dog
+t180,Delivery trucks double park and honk constantly on our street.,11215,,o023,o052,,,true,multi_issue,Illegal Parking|Double Parked Blocking Traffic,Noise - Vehicle|Car/Truck Horn
+t181,A new crosswalk ramp at the corner is broken so wheelchairs can't use it.,11229,,o308,,,,true,plain,Sidewalk Condition|Pedestrian Ramp Defective,
+t182,the bike rack outside the library is bent and loose,10314,,o475,,,,true,misspelled,Bike Rack|Damaged/Bent/Loose/Leaning,
+t183,The LinkNYC kiosk on my corner is smashed and not working.,10001,,o563,,,,true,plain,LinkNYC|Damaged/Defective,
+t184,"My neighbor keep a rooster in the yard, it make noise every morning.",11373,,o398,,,,true,non_native,Illegal Animal Kept as Pet|Rooster,
+t185,"There's a wasp nest under the stairs of a house next door, the owner won't remove it.",11432,,o391,,,,true,plain,Harboring Bees/Wasps|Bees/Wasps - Not a beekeper,
+t186,"branches from the street tree are hanging so low they block the street, trucks keep hitting them",11104,,o106,,,,true,short_angry,Overgrown Tree/Branches|Blocking Street,
+t187,The bench at the bus stop is broken and leaning.,10456,,o583,,,,true,plain,Bench|Damaged/Bent/Loose/Leaning,
+t188,"oil spilled all over the street from a truck, its slippery",11226,,o555,,,,true,misspelled,Hazardous Material|Chemical Spill,
+t189,A sanitation truck driver was driving recklessly and ran a red light.,11211,,o458,,,,true,plain,Sanitation Worker or Vehicle Complaint|Unsafe Driving,
+t190,"Dust from the building demolition is coming everywhere, on cars and windows.",10025,,o439,o274,,,true,non_native,Air Quality|Dust from Construction,Indoor Air Quality|Dust from Construction
+t191,Thick black smoke from a building chimney every morning.,11234,,o566,,,,true,plain,Air Quality|Chimney/Vent Smoke,
+t192,"There's a cellar door on the sidewalk in front of the store that they leave open all day with no cones or anything around it, someone is going to fall in",10466,,o549,,,,true,rambling,Sidewalk Condition|Cellar Door Open/Unprotected,
+t193,Someone keeps posting stickers on every street sign and pole in the neighborhood.,10003,,o347,,,,true,plain,Illegal Posting|Sticker or Decal,
+t194,I smell gas really strong in my hallway!!,11229,,,,emergency,,true,short_angry,,
+t195,My elderly neighbor collapsed on the stairs and won't wake up.,10466,,,,emergency,,true,plain,,
+t196,"Car accident on the corner, one man is hurt and bleeding.",11368,,,,emergency,,true,non_native,,
+t197,Smoke is pouring out of the windows of the house across the street.,10314,,,,emergency,,true,plain,,
+t198,power line came down in the storm and its sparkin on the sidewalk,11211,,,,emergency,,true,misspelled,,
+t199,"there's a guy outside threatening people with a knife and he just cut someone, please send someone",10456,,,,emergency,,true,rambling,,
+t200,A child fell into the water at the pier and is struggling.,11201,,,,emergency,,true,plain,,
+t201,What's the best pizza place near Penn Station?,10001,,,,not_311,,true,plain,,
+t202,my amazon package never arrived and the seller won't refund me,11104,,,,not_311,,true,short_angry,,
+t203,"My cat is sick and not eating, what should I do?",11373,,,,not_311,,true,non_native,,
+t204,"My cell phone screen cracked, where can I fix it?",10025,,,,not_311,,true,plain,,
+t205,my boyfriend broke up with me and i feel bad,11226,,,,not_311,,true,misspelled,,
+t206,Can you recommend a good movie for tonight?,10462,,,,not_311,,true,plain,,
+t207,I want to dispute a parking ticket I got last week.,11229,,,,not_in_catalog,,true,plain,,
+t208,"I have a question about my property tax bill, the amount is wrong.",11432,,,,not_in_catalog,,true,non_native,,
+t209,How do I apply for an IDNYC card?,10031,,,,not_in_catalog,,true,plain,,
+t210,how do i sign up for the affordable housing lottery,11207,,,,not_in_catalog,,true,misspelled,,
+t211,"I need to renew my food vendor license, where do I go?",10003,,,,not_in_catalog,,true,plain,,
+t212,When is alternate side parking suspended for the holiday?,11215,,,,not_in_catalog,,true,plain,,
+t213,I want to request a speed hump on my residential street.,10456,,,,not_in_catalog,,true,plain,,

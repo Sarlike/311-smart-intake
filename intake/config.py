@@ -8,6 +8,7 @@ from dotenv import load_dotenv
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 MODELS = ROOT / "models"
+EVAL_DIR = ROOT / "eval"
 
 OPTIONS_PATH = DATA / "options.parquet"
 DESCRIPTIONS_PATH = DATA / "option_descriptions.csv"

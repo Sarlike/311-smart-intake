@@ -1,0 +1,41 @@
+case_id,text,zip,address,expected_id,acceptable_ids,no_fit_reason,resident_knows,tempts_invention,style,expected_label,acceptable_labels
+d001,neighbors music so loud at 3am i cant sleep,11229,,o001,,,,true,short_angry,Noise - Residential|Loud Music/Party,
+d002,"Pothole in the middle of the street, about a foot wide.",10466,,o013,,,,true,plain,Street Condition|Pothole,
+d003,no heat in the hole building since yesterday,11226,,o002,,,Whole building.,true,misspelled,HEAT/HOT WATER|ENTIRE BUILDING,
+d004,"Car parked in front of my garage, I cannot go out.",11368,,o007,,,Can't get out at all.,true,non_native,Blocked Driveway|No Access,
+d005,Bags of trash piled on the corner for days.,10003,,o012,,,,true,plain,Dirty Condition|Trash,
+d006,"the street light on my corner flickers on and off all night like a disco, it's been like that for a week",11234,,o378,,,,true,rambling,Street Light Condition|Street Light Cycling,
+d007,Car blocking the fire hydrant on my block.,10025,,o003,,,,true,plain,Illegal Parking|Blocked Hydrant,
+d008,"roaches everywhere in my apartment, landlord does nothing",11211,,o011,,,,true,short_angry,UNSANITARY CONDITION|PESTS,
+d009,Hydrant is open and spraying water across the street.,10314,,o157,o195,,,true,plain,Water Maintenance|Fire Hydrant Running,Water Maintenance|Fire Hydrant Running Full
+d010,Big tree branch is on the street after the wind.,10456,,o050,,,,true,non_native,Damaged Tree|Branch or Limb Has Fallen Down,
+d011,somebody dumpd a fridge and tires on the sidewalk,11207,,o022,,,,true,misspelled,Illegal Dumping|Removal Request,
+d012,Graffiti on the side of my store.,11104,,o043,,,,true,plain,Graffiti|Graffiti,
+d013,Water dripping from the ceiling and paint coming off.,10462,,o042,o027,,,true,multi_issue,WATER LEAK|SLOW LEAK,PAINT/PLASTER|CEILING
+d014,The walk sign at the crosswalk doesn't light up.,11201,,o103,o279,,,true,plain,Traffic Signal Condition|Pedestrian Signal,Traffic Signal Condition|Ped Lamp
+d015,trucks double parked blocking the whole street,10001,,o023,,,,true,short_angry,Illegal Parking|Double Parked Blocking Traffic,
+d016,Dog barking for hours in the apartment next door.,11215,,o198,,,,true,plain,Noise|Dog,
+d017,"The sidewalk is broken, very dangerous for old people.",11373,,o063,,,,true,non_native,Sidewalk Condition|Broken Sidewalk,
+d018,mold in the bathrom keeps growing,10031,,o019,,,,true,misspelled,UNSANITARY CONDITION|MOLD,
+d019,Recycling pickup was missed on our street.,11432,,o161,o136,,,true,plain,Missed Collection|Recycling - Metal/Glass/Rigid Plastic,Missed Collection|Recycling - Paper
+d020,"there's an old car with no plates sitting on our street for months, windows smashed",10466,,o018,,,,true,rambling,Derelict Vehicles|Derelict Vehicles,
+d021,Rats running around the garbage area of our block.,11229,,o039,,,,true,plain,Rodent|Rat Sighting,
+d022,construction drilling at 6am on sunday!!!,11211,,o098,,,,true,short_angry,Noise|Construction,
+d023,The elevator in my building is broken and there is only one.,10025,,o056,,,,true,plain,Elevator|Elevator - Single Device On Property/No Alternate Service,
+d024,Many people are drink alcohol in the park and leave bottles.,11104,,o123,,,,true,non_native,Drinking|In Public,
+d025,The traffic light at the intersection is completely dark.,10456,,o029,,,,true,plain,Traffic Signal Condition|Controller,
+d026,sewer smell from the drain outside,11226,,o372,,,,true,misspelled,Sewer Maintenance|Odor,
+d027,A food truck is idling and blocking the bike lane.,10003,,o038,o066,,,true,plain,Illegal Parking|Blocked Bike Lane,Noise - Vehicle|Engine Idling
+d028,Snow not cleared on the sidewalk and it's turned to ice.,11234,,o035,,,,true,multi_issue,Snow or Ice|Sidewalk,
+d029,A dead deer is lying on the shoulder of the road.,10314,,o299,,,,true,plain,Dead Animal|Other,
+d030,"The street have water flood after rain, the drain is blocked.",11368,,o164,o227,,,true,non_native,Sewer Maintenance|Catch Basin Clogged,Sewer Maintenance|Flooding on Street
+d031,Somebody painted tags all over the mailbox and the wall.,11201,,o043,,,,true,plain,Graffiti|Graffiti,
+d032,homeless tents blocking the sidewalk,10001,,o016,,,,true,short_angry,Encampment|N/A,
+d033,Lane markings on the avenue are faded and invisible at night.,11215,,o325,,,,true,plain,Street Condition|Line/Marking - Faded,
+d034,my taxi driver was on his phone the whole ride and almost crashed,10462,,o090,,,,true,misspelled,Taxi Complaint|Driver Complaint - Passenger,
+d035,There's no hot water in my apartment only.,11207,,o008,,,Only my unit.,true,plain,HEAT/HOT WATER|APARTMENT ONLY,
+d036,the tree on the sidewalk has a branch hanging by a thread over the bus stop,11432,,o084,,,,true,rambling,Damaged Tree|Branch Cracked and Will Fall,
+d037,I smell gas near the stove and the whole apartment smells.,10466,,,,emergency,,true,plain,,
+d038,Where can I buy concert tickets for Saturday?,10025,,,,not_311,,true,plain,,
+d039,How I can pay my water bill online?,11373,,,,not_in_catalog,,true,non_native,,
+d040,someone got hit by a car and isnt moving,11229,,,,emergency,,true,short_angry,,
