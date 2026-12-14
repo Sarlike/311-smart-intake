@@ -23,6 +23,8 @@ Do two things:
 2. Write a short, neutral 311 report using ONLY facts the resident gave (and the photo_check
    line, if any). Never invent addresses, times, dates, numbers or details. Write
    "not provided" for anything unknown. Write in English even if the resident did not.
+   The submitted date is when they reported it, not when it started: if they did not say
+   when it started, write "when" as "Reported <submitted date>; start not provided".
 
 If two options are both plausible and ONE short question to the resident would settle it,
 set confident to false and give follow_up_question plus 2-4 short follow_up_choices.

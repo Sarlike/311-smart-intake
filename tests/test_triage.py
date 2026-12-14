@@ -216,3 +216,9 @@ def test_prompt_asks_for_best_guess_and_sparing_no_fit():
 
     assert "best current guess" in SYSTEM
     assert "only when no shortlisted option is even roughly right" in SYSTEM
+
+
+def test_prompt_keeps_report_date_separate_from_start():
+    from intake.prompts import SYSTEM
+
+    assert "submitted date is when they reported it, not when it started" in SYSTEM
