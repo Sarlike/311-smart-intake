@@ -6,7 +6,7 @@ An applied-AI project: a local search narrows 584 official 311 categories down t
 LLM call picks the best one (or asks one short question), and a LightGBM model trained on
 7.4 million past 311 requests estimates the wait.
 
-**Live app: _coming soon_** · [Results](#results) · [How it works](#how-it-works) · [Honest limitations](#honest-limitations) · [Run it yourself](#run-it-yourself)
+**[Live app](https://appapppy-dsvbhvtyuvabaeejilfmql.streamlit.app/)** · [Results](#results) · [How it works](#how-it-works) · [Honest limitations](#honest-limitations) · [Run it yourself](#run-it-yourself)
 
 ![A no-heat complaint matched to Heat/Hot Water / Entire Building, with the agency, a 1–2 day fix estimate, the area comparison and a draft report](docs/img/result-no-heat.jpg)
 
