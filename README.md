@@ -8,7 +8,7 @@ LLM call picks the best one (or asks one short question), and a LightGBM model t
 
 **Live app: _coming soon_** · [Results](#results) · [How it works](#how-it-works) · [Honest limitations](#honest-limitations) · [Run it yourself](#run-it-yourself)
 
-![A Spanish description of water gushing from the pavement, classified as a water main break with a resolution estimate and an English report draft](docs/img/result-spanish-water.jpg)
+![A no-heat complaint matched to Heat/Hot Water / Entire Building, with the agency, a 1–2 day fix estimate, the area comparison and a draft report](docs/img/result-no-heat.jpg)
 
 ---
 
