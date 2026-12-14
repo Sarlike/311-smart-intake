@@ -1,0 +1,57 @@
+{
+  "train_window": "before 2026-03-01",
+  "test_window": "2026-03-01 to 2026-09-08 (exclusive)",
+  "train_rows_available": 4131334,
+  "train_rows_used": 3000000,
+  "test_rows": 1911725,
+  "test_window_still_open_share": 0.0379,
+  "model": {
+    "pinball_log": {
+      "0.25": 0.3925,
+      "0.5": 0.4905,
+      "0.75": 0.3913
+    },
+    "coverage_p25_p75": 0.4509,
+    "median_abs_error_hours": 4.65
+  },
+  "baseline_complaint_type": {
+    "pinball_log": {
+      "0.25": 0.4183,
+      "0.5": 0.521,
+      "0.75": 0.4114
+    },
+    "coverage_p25_p75": 0.51,
+    "median_abs_error_hours": 5.16
+  },
+  "baseline_type_and_descriptor": {
+    "pinball_log": {
+      "0.25": 0.4087,
+      "0.5": 0.5028,
+      "0.75": 0.399
+    },
+    "coverage_p25_p75": 0.5046,
+    "median_abs_error_hours": 4.88
+  },
+  "features": [
+    "complaint_type",
+    "descriptor",
+    "agency",
+    "zip",
+    "borough",
+    "hour",
+    "weekday",
+    "month"
+  ],
+  "rounds": 400,
+  "params": {
+    "learning_rate": 0.08,
+    "num_leaves": 127,
+    "min_data_in_leaf": 200,
+    "max_cat_to_onehot": 8,
+    "cat_smooth": 20,
+    "feature_fraction": 0.9,
+    "verbose": -1,
+    "seed": 42
+  },
+  "runtime_seconds": 82
+}

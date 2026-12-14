@@ -6,3 +6,4 @@ extend-exclude = [".venv", ".superpowers"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"
+filterwarnings = ["error::pandas.errors.Pandas4Warning"]
