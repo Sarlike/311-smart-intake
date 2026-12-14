@@ -122,7 +122,7 @@ intake/                  catalog, validation, shortlist, LLM client, prompts, tr
 build/                   one-off scripts that build the data files from the 311 warehouse
 eval/                    test and dev cases, evaluation runner, results
 rdd/, models/s_full.onnx the road damage detector, copied from its repo
-tests/                   108 tests, run in CI without any API keys
+tests/                   118 tests, run in CI without any API keys
 ```
 
 ## Honest limitations

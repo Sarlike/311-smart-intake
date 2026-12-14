@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from typing import Literal
 
 import numpy as np
-from PIL import UnidentifiedImageError
+from PIL import Image, UnidentifiedImageError
 
 from intake.catalog import Option
 from intake.config import RDD_CONF
@@ -49,7 +49,7 @@ def check_photo(data: bytes, catalog: dict[str, Option], detector: Detector) -> 
         return PhotoCheck(error="That photo is too large (max 20 MB)")
     try:
         image = load_image(data)
-    except (UnidentifiedImageError, OSError, ValueError):
+    except (UnidentifiedImageError, Image.DecompressionBombError, OSError, ValueError):
         return PhotoCheck(error="Couldn't read that photo")
     dets = detector.detect(image)
     finding, conf, option_id = map_finding(dets, catalog)

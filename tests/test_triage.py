@@ -222,3 +222,18 @@ def test_prompt_keeps_report_date_separate_from_start():
     from intake.prompts import SYSTEM
 
     assert "submitted date is when they reported it, not when it started" in SYSTEM
+
+
+@pytest.mark.parametrize("bad", [
+    {"no_fit_reason": ["x"], "option_id": None},
+    {"runner_up_ids": 5},
+    {"follow_up_choices": "Yes or no", "confident": False, "follow_up_question": "Q?"},
+    {"report": ["not", "a", "dict"]},
+])
+def test_wrong_shapes_never_crash(bad):
+    raw = pick() | bad
+    try:
+        parsed = parse_pick(raw, set(ALLOWED))
+    except InvalidLLMOutput:
+        return
+    assert all(len(c) > 1 for c in parsed.choices)

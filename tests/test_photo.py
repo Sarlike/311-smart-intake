@@ -68,3 +68,11 @@ def test_llm_line_only_when_found(catalog, detector, monkeypatch):
     assert result.boxed is not None
     monkeypatch.setattr(detector, "detect", lambda image: [])
     assert check_photo(FIXTURE.read_bytes(), catalog, detector).llm_line is None
+
+
+def test_huge_pixel_count_is_unreadable_not_a_crash(catalog, detector, monkeypatch):
+    from PIL import Image
+
+    monkeypatch.setattr(Image, "MAX_IMAGE_PIXELS", 100)
+    check = check_photo(FIXTURE.read_bytes(), catalog, detector)
+    assert check.error == "Couldn't read that photo"

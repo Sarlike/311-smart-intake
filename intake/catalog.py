@@ -60,5 +60,8 @@ def card_text(o: Option) -> str:
 
 
 def load_zips(path: Path = ZIPS_PATH) -> pd.DataFrame:
-    """ZIP table indexed by 5-digit ZIP: borough, neighborhood, wait index."""
-    return pd.read_parquet(path).set_index("zip")
+    """ZIP table indexed by 5-digit ZIP: borough, neighborhood, wait index.
+    ZIPs with no borough (mostly geocoding noise outside the city) are left out."""
+    zips = pd.read_parquet(path)
+    zips = zips[zips["borough"].notna() & (zips["borough"].astype(str).str.strip() != "")]
+    return zips.set_index("zip")

@@ -56,9 +56,17 @@ def parse_pick(raw: dict, allowed_ids: set[str]) -> Pick:
     if not isinstance(raw, dict):
         raise InvalidLLMOutput("not an object")
     option_id = raw.get("option_id")
+    if not isinstance(option_id, (str, int, type(None))):
+        raise InvalidLLMOutput("option_id has the wrong type")
     option_id = str(option_id) if option_id not in (None, "", "null") else None
     reason = raw.get("no_fit_reason") or None
-    guesses = [str(i) for i in (raw.get("runner_up_ids") or []) if str(i) in allowed_ids]
+    if not isinstance(reason, (str, type(None))):
+        raise InvalidLLMOutput("no_fit_reason has the wrong type")
+    runner_raw = raw.get("runner_up_ids") or []
+    choices_raw = raw.get("follow_up_choices") or []
+    if not isinstance(runner_raw, list) or not isinstance(choices_raw, list):
+        raise InvalidLLMOutput("runner_up_ids and follow_up_choices must be lists")
+    guesses = [str(i) for i in runner_raw if str(i) in allowed_ids]
     if option_id is None and reason is None and raw.get("follow_up_question") and guesses:
         option_id = guesses[0]  # asked a question without a best guess: use its first candidate
     if option_id is not None and option_id not in allowed_ids:
@@ -71,11 +79,10 @@ def parse_pick(raw: dict, allowed_ids: set[str]) -> Pick:
     if not isinstance(report_raw, dict) and reason != "not_311" and reason != "emergency":
         raise InvalidLLMOutput("missing report")
     report = Report(**{k: _text((report_raw or {}).get(k)) for k in REPORT_KEYS})
-    runner_ups = [
-        str(i) for i in (raw.get("runner_up_ids") or []) if str(i) in allowed_ids and i != option_id
-    ][:2]
+    runner_ups = [i for i in guesses if i != option_id][:2]
     question = raw.get("follow_up_question") or None
-    choices = [str(c) for c in (raw.get("follow_up_choices") or []) if str(c).strip()][:4]
+    question = str(question) if question else None
+    choices = [str(c) for c in choices_raw if str(c).strip()][:4]
     confident = bool(raw.get("confident", True))
     if not confident and (not question or len(choices) < 2 or option_id is None):
         confident = True

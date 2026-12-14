@@ -3,7 +3,6 @@ estimate and a drafted report."""
 import hashlib
 import os
 import sys
-from datetime import datetime
 from pathlib import Path
 
 import streamlit as st
@@ -17,7 +16,7 @@ from intake.photo import check_photo
 from intake.report import template_report
 from intake.resolution import ResolutionModel, area_comparison, format_range
 from intake.shortlist import make_shortlister
-from intake.submission import Submission
+from intake.submission import Submission, now_nyc
 from intake.triage import TriageResult, answer_followup, triage
 from intake.validate import InputError, check_description, check_zip
 from rdd.detect import Detector
@@ -93,10 +92,14 @@ def show_option(option: Option, sub: Submission) -> None:
         st.markdown(line)
 
 
-def show_report(report, key: str = "report_text") -> None:
+def show_report(report) -> None:
     st.markdown("#### Draft 311 report")
-    st.text_area("Edit and copy this into 311 (online, app or phone)", report.to_text(),
-                 height=220, key=key)
+    text = report.to_text()
+    if state.get("report_source") != text:  # a new report replaces the old (edited) one
+        state.report_source = text
+        state.report_text = text
+    st.text_area("Edit and copy this into 311 (online, app or phone)", height=220,
+                 key="report_text")
 
 
 def show_result(result: TriageResult) -> None:
@@ -116,6 +119,7 @@ def show_result(result: TriageResult) -> None:
         if st.button("Continue", key="followup_go"):
             reply = other.strip() or (None if answer == "Not sure" else answer)
             state.result = answer_followup(result, reply, R["catalog"], LLM)
+            state.cache[state.cache_key] = state.result  # a resubmit reuses the final answer
             st.rerun()
         return
     if result.status == "fallback":
@@ -160,15 +164,19 @@ if submitted:
             key = hashlib.sha256(
                 f"{clean}\x1f{zip5}\x1f{address.strip()}".encode() + photo_bytes
             ).hexdigest()
-            borough = R["zips"].loc[zip5, "borough"] or ""
+            borough = str(R["zips"].loc[zip5, "borough"])
             photo_check = check_photo(photo_bytes, R["catalog"], R["detector"]) if photo else None
             state.sub = Submission(clean, zip5, borough, address.strip() or None,
-                                   datetime.now(), photo_check)
+                                   now_nyc(), photo_check)
             state.chosen = None
-            if key not in state.cache:  # identical resubmissions don't spend AI quota
+            state.cache_key = key
+            if key in state.cache:  # identical resubmissions don't spend AI quota
+                state.result = state.cache[key]
+            else:
                 state.submissions += 1
-                state.cache[key] = triage(state.sub, R["catalog"], R["shortlister"], LLM)
-            state.result = state.cache[key]
+                state.result = triage(state.sub, R["catalog"], R["shortlister"], LLM)
+                if not (state.result.status == "fallback" and LLM is not None):
+                    state.cache[key] = state.result  # an outage is worth retrying
 
 if state.result is not None:
     show_result(state.result)

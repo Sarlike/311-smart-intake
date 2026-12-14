@@ -1,8 +1,16 @@
 """What the resident submitted."""
 from dataclasses import dataclass
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 from intake.photo import PhotoCheck
+
+NYC = ZoneInfo("America/New_York")
+
+
+def now_nyc(now: datetime | None = None) -> datetime:
+    """Current New York local time, naive (the server may run in UTC)."""
+    return (now or datetime.now(NYC)).astimezone(NYC).replace(tzinfo=None)
 
 
 @dataclass

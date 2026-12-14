@@ -111,3 +111,9 @@ def test_descriptor_case_variants_merge_to_most_common_spelling(warehouse):
 def test_retired_categories_excluded(warehouse):
     opts = pd.read_parquet(warehouse / "options.parquet")
     assert "Retired" not in set(opts.complaint_type)
+
+
+def test_zips_without_borough_are_not_offered():
+    zips = load_zips()
+    assert zips["borough"].notna().all() and (zips["borough"] != "").all()
+    assert "11501" not in zips.index  # Nassau County geocode noise in the 311 data
