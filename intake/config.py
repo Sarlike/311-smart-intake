@@ -26,6 +26,8 @@ WAREHOUSE_PATH = Path(
 
 RDD_CONF = 0.07  # photo-level threshold chosen in the road damage detector project
 SHORTLIST_K = 15
+SHORTLISTER = "tfidf"  # "tfidf" or "embedding": chosen on the dev set (eval/README.md)
+EMBED_MODEL = "BAAI/bge-small-en-v1.5"
 MIN_PAIR_COUNT = 200
 ACTIVE_SINCE = "2026-09-01"  # options must still be in use (data ends 2026-12-07)
 DESC_MIN = 10
