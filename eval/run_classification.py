@@ -73,6 +73,16 @@ def _ids(cell: str) -> list[str]:
     return [i for i in (cell or "").split(";") if i]
 
 
+def resident_facts(row, catalog: dict[str, Option]) -> str:
+    """What the simulated resident knows: the case's extra facts plus the true situation in
+    plain words (the option's description, never its name or id). This makes follow-up gains
+    an upper bound: a real resident may describe things less clearly."""
+    parts = [row["resident_knows"].strip()] if row["resident_knows"].strip() else []
+    if row["expected_id"] in catalog and catalog[row["expected_id"]].description:
+        parts.append(catalog[row["expected_id"]].description)
+    return " ".join(parts) or "nothing more"
+
+
 def _submission(row) -> Submission:
     return Submission(row.text, row.zip, "", row.address or None, EVAL_TIME, None)
 
@@ -100,7 +110,7 @@ def run_llm(name: str, cases: pd.DataFrame, catalog: dict[str, Option], llm: Cac
         if asked:
             answer = None
             if resident is not None:
-                system = RESIDENT_SYSTEM.format(facts=row.resident_knows or "nothing more")
+                system = RESIDENT_SYSTEM.format(facts=resident_facts(row._asdict(), catalog))
                 try:
                     answer = resident.complete_json(system, result.question).get("answer")
                 except LLMUnavailable:

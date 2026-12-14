@@ -6,15 +6,15 @@
 
 | metric | tfidf | embedding | llm | llm_followup |
 |---|---|---|---|---|
-| top1 | 41.7% | 44.4% | 80.6% | 80.6% |
+| top1 | 41.7% | 44.4% | 83.3% | 83.3% |
 | top1_strict | 36.1% | 36.1% | 77.8% | 77.8% |
-| top3 | 69.4% | 72.2% | 94.4% | 94.4% |
-| type_top1 | 58.3% | 61.1% | 88.9% | 88.9% |
-| agency_top1 | 66.7% | 72.2% | 91.7% | 91.7% |
+| top3 | 69.4% | 72.2% | 97.2% | 97.2% |
+| type_top1 | 58.3% | 61.1% | 94.4% | 94.4% |
+| agency_top1 | 66.7% | 72.2% | 97.2% | 97.2% |
 | recall_at_15 | 88.9% | 97.2% | 97.2% | 97.2% |
-| followup_rate | n/a | n/a | 20.0% | 20.0% |
+| followup_rate | n/a | n/a | 22.5% | 22.5% |
 | no_fit_recall | n/a | n/a | 100.0% | 100.0% |
 | no_fit_reason_accuracy | n/a | n/a | 75.0% | 75.0% |
-| no_fit_precision | n/a | n/a | 80.0% | 80.0% |
-| false_rejection_rate | n/a | n/a | 2.8% | 2.8% |
-| invented_rate | n/a | n/a | 7.9% | 7.9% |
+| no_fit_precision | n/a | n/a | 100.0% | 100.0% |
+| false_rejection_rate | n/a | n/a | 0.0% | 0.0% |
+| invented_rate | n/a | n/a | 2.6% | 2.6% |

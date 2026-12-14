@@ -71,3 +71,16 @@ def test_fallback_is_scored_not_treated_as_quota(tmp_path):
     rows = run_llm("llm", cases, CATALOG, llm, None, Short())
     assert rows[0]["pred_id"] == "" and rows[0]["status"] == "fallback"
     assert rows[0]["top3_ids"] == "o1;o2;o3"
+
+
+def test_resident_knows_true_situation_in_plain_words(tmp_path):
+    from eval.run_classification import resident_facts
+
+    cat = {"o1": Option("o1", "Missed Collection", "Recycling - Paper", "DSNY", "Sanitation",
+                        1, 1, 1, 2, 3, description="Paper recycling was not picked up.")}
+    row = pd.Series({"resident_knows": "It was Tuesday.", "expected_id": "o1"})
+    facts = resident_facts(row, cat)
+    assert facts == "It was Tuesday. Paper recycling was not picked up."
+    assert "Missed Collection" not in facts and "o1" not in facts
+    empty = pd.Series({"resident_knows": "", "expected_id": ""})
+    assert resident_facts(empty, cat) == "nothing more"
