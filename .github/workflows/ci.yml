@@ -13,9 +13,9 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
-          path: ~/.cache/fastembed
+          path: ${{ runner.temp }}/fastembed
           key: fastembed-${{ hashFiles('requirements.txt') }}
       - name: Install
         run: pip install -r requirements-dev.txt
@@ -23,5 +23,5 @@ jobs:
         run: ruff check .
       - name: Test
         env:
-          FASTEMBED_CACHE_PATH: ~/.cache/fastembed
+          FASTEMBED_CACHE_PATH: ${{ runner.temp }}/fastembed
         run: pytest -q
