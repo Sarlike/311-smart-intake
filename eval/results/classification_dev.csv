@@ -375,13 +375,13 @@ Where: not provided, 11368
 When: 2026-12-14
 
 Details: The resident reports that a car is blocking their garage access.",gemini
-d005,llm_followup,o096,o096;o012;o188,o481;o237;o175;o059;o265;o450;o188;o288;o096;o108;o012;o068;o247;o141;o022,,done,True,0,,"Trash bags piled on corner
+d005,llm_followup,o012,o012;o096;o022,o481;o237;o175;o059;o265;o450;o188;o288;o096;o108;o012;o068;o247;o141;o022,,done,True,0,,"Dirty Condition / Trash
 
-What: Bags of trash have been piled on the corner for several days.
-Where: Zip code 10003; exact address not provided.
-When: Reported on 2026-12-14.
+What: Bags of trash piled on the corner and loose trash or litter on the street or sidewalk.
+Where: 10003
+When: 2026-12-14
 
-Details: Resident reports trash bags have been sitting on the corner for days.",gemini
+Details: Resident reports bags of trash have been piled on the corner for days, resulting in a generally dirty condition with loose trash or litter.",gemini
 d006,llm_followup,o378,o378;o466;o026,o504;o564;o378;o397;o373;o252;o026;o425;o351;o503;o345;o466;o562;o329;o269,,done,False,0,,"Street light flickering
 
 What: A street light is constantly turning on and off throughout the night.
@@ -431,13 +431,13 @@ Where: not provided, 11104
 When: 2026-12-14
 
 Details: The resident reports graffiti on the side of their store.",gemini
-d013,llm_followup,o089,o089;o027;o042,o027;o089;o267;o042;o037;o448;o249;o019;o218;o024;o233;o189;o124;o174;o405,,done,True,0,,"Water leak and ceiling damage
+d013,llm_followup,o042,o042;o089;o027,o027;o089;o267;o042;o037;o448;o249;o019;o218;o024;o233;o189;o124;o174;o405,,done,True,0,,"Water leak and ceiling damage
 
 What: Water is dripping from the ceiling and paint is peeling off.
-Where: Address not provided, Zip code 10462
+Where: not provided, 10462
 When: 2026-12-14
 
-Details: Resident reports water dripping from the ceiling and paint coming off.",gemini
+Details: The resident reports a slow drip of water from the ceiling and associated paint damage.",gemini
 d014,llm_followup,o103,o103;o279;o278,o279;o506;o329;o373;o103;o253;o278;o361;o111;o408;o331;o497;o026;o302;o184,,done,False,0,,"Pedestrian walk signal not working
 
 What: The walk sign at the crosswalk does not light up.
@@ -473,13 +473,13 @@ Where: Address not provided, Zip code 10031.
 When: 2026-12-14
 
 Details: Resident states that mold in the bathroom keeps growing.",gemini
-d019,llm_followup,o115,o115;o136;o161,o136;o166;o115;o161;o059;o323;o112;o068;o188;o481;o436;o265;o160;o175;o158,,done,True,0,,"Missed Recycling Collection
+d019,llm_followup,o161,o161;o115;o136,o136;o166;o115;o161;o059;o323;o112;o068;o188;o481;o436;o265;o160;o175;o158,,done,True,0,,"Missed Collection / Recycling - Metal/Glass/Rigid Plastic
 
-What: Recycling pickup was missed on the street.
-Where: 11432
+What: The resident reported that their metal, glass, or plastic recycling was not picked up.
+Where: not provided, 11432
 When: 2026-12-14
 
-Details: The resident reported that recycling collection was missed on their street.",gemini
+Details: The resident stated that the recycling pickup was missed on their street.",gemini
 d020,llm_followup,o018,o018;o010;o242,o010;o018;o318;o393;o152;o528;o242;o248;o359;o192;o258;o119;o046;o344;o093,,done,False,0,,"Abandoned derelict vehicle
 
 What: An old vehicle with no license plates and smashed windows has been parked on the street for months.
@@ -550,13 +550,13 @@ Where: Zip code 10314; specific address not provided.
 When: 2026-12-14
 
 Details: The resident reported a dead deer on the shoulder of the road.",gemini
-d030,llm_followup,o227,o227;o164,o164;o227;o352;o249;o553;o499;o107;o189;o132;o003;o015;o106;o035;o564;o087,,done,True,0,,"Street flooding and blocked drain
+d030,llm_followup,o164,o164;o227,o164;o227;o352;o249;o553;o499;o107;o189;o132;o003;o015;o106;o035;o564;o087,,done,True,0,,"Clogged Catch Basin
 
-What: The resident reports street flooding following rain and notes that the drain is blocked.
-Where: Zip code 11368; specific address not provided.
+What: The storm drain in the street is blocked with trash or debris, causing flooding after rain.
+Where: Zip code 11368, exact address not provided.
 When: 2026-12-14
 
-Details: The resident observed water flooding the street after rain and identified a blocked drain as the cause.",gemini
+Details: The resident reports that the street has water flooding after rain because a specific catch basin is blocked with trash or debris.",gemini
 d031,llm_followup,o043,o043,o024;o248;o043;o109;o027;o347;o416;o272;o521;o414;o169;o396;o183;o229;o582,,done,False,0,,"Graffiti reported on mailbox and wall
 
 What: Graffiti tags have been painted on a mailbox and a wall.
@@ -578,13 +578,13 @@ Where: not provided
 When: 2026-12-14
 
 Details: The resident reports that the lane markings on the avenue are faded and difficult to see at night.",gemini
-d034,llm_followup,o090,o090;o334;o178,o192;o510;o518;o531;o090;o144;o142;o477;o293;o334;o051;o178;o359;o557;o584,,done,True,0,,"Taxi Driver Complaint
+d034,llm_followup,o090,o090;o334;o531,o192;o510;o518;o531;o090;o144;o142;o477;o293;o334;o051;o178;o359;o557;o584,,done,True,0,,"Complaint regarding yellow taxi driver behavior
 
-What: The passenger reports that the taxi driver was using their phone during the ride and drove recklessly, nearly causing a crash.
-Where: 10462
+What: The passenger reports that the taxi driver was using their phone during the entire ride and nearly caused a collision.
+Where: Not provided
 When: 2026-12-14
 
-Details: The passenger states the driver was on their phone for the duration of the trip and almost crashed the vehicle.",gemini
+Details: The resident states they were a passenger in a yellow taxi. They observed the driver using a phone throughout the trip and noted that the driver almost crashed the vehicle.",gemini
 d035,llm_followup,o008,o008;o031;o049,o008;o002;o337;o232;o072;o077;o083;o031;o124;o101;o367;o464;o049;o558;o519,,done,False,0,,"No hot water in apartment
 
 What: The resident reports that there is no hot water in their apartment only.
