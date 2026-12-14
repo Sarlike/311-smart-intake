@@ -5,6 +5,10 @@
 Train: kpi-eligible requests created before 2026-03-01 (up to 3M sampled).
 Test: requests created 2026-03-01 to 2026-09-08, ending 90+ days before the data's end
 (2026-12-07) so slow requests have had time to close.
+The reported metrics come from that time split. The shipped models are then refit on all
+requests created before 2026-09-08, because the city introduced new category names in mid-2026
+that barely appear before March. Categories with under 500 training rows fall back to their
+own historical quartiles in the app.
 Writes models/resolution_p{25,50,75}.txt, models/resolution_categories.json and
 eval/results/resolution_metrics.json.
 """
@@ -26,7 +30,7 @@ from intake.config import (
     RESOLUTION_MODEL_PATHS,
     WAREHOUSE_PATH,
 )
-from intake.resolution import CATEGORICAL, FEATURES, to_frame
+from intake.resolution import CATEGORICAL, FEATURES, pair_key, to_frame
 
 TRAIN_END = "2026-03-01"
 TEST_START, TEST_END = "2026-03-01", "2026-09-08"
@@ -107,10 +111,24 @@ def main() -> None:
     for q in QUANTILES:
         data = lgb.Dataset(x_train, y_train, categorical_feature=CATEGORICAL, free_raw_data=False)
         booster = lgb.train(PARAMS | {"objective": "quantile", "alpha": q}, data, ROUNDS)
-        booster.save_model(str(RESOLUTION_MODEL_PATHS[q]))
         preds[q] = booster.predict(x_test)
-        print(f"trained q={q} ({time.perf_counter() - start_time:.0f}s)")
-    RESOLUTION_CATEGORIES_PATH.write_text(json.dumps(categories), encoding="utf-8")
+        print(f"evaluated q={q} ({time.perf_counter() - start_time:.0f}s)")
+
+    # Production refit on everything up to the end of the test window.
+    full = pd.concat([train, test], ignore_index=True)
+    if len(full) > MAX_TRAIN:
+        full = full.sample(MAX_TRAIN, random_state=SEED)
+    prod_categories = {c: sorted(full[c].dropna().astype(str).unique().tolist())
+                       for c in CATEGORICAL}
+    x_full, y_full = to_frame(full, prod_categories), np.log(full["hours"].to_numpy())
+    for q in QUANTILES:
+        data = lgb.Dataset(x_full, y_full, categorical_feature=CATEGORICAL)
+        booster = lgb.train(PARAMS | {"objective": "quantile", "alpha": q}, data, ROUNDS)
+        booster.save_model(str(RESOLUTION_MODEL_PATHS[q]))
+        print(f"production q={q} ({time.perf_counter() - start_time:.0f}s)")
+    counts = full.groupby(["complaint_type", "descriptor"]).size()
+    prod_categories["pair_counts"] = {pair_key(t, d): int(n) for (t, d), n in counts.items()}
+    RESOLUTION_CATEGORIES_PATH.write_text(json.dumps(prod_categories), encoding="utf-8")
 
     metrics = {
         "train_window": f"before {TRAIN_END}",
@@ -124,6 +142,7 @@ def main() -> None:
         "baseline_type_and_descriptor": scores(
             y_test, group_quantiles(train, test, ["complaint_type", "descriptor"])
         ),
+        "production_model": f"refit on {len(full):,} requests created before {TEST_END}",
         "features": FEATURES,
         "rounds": ROUNDS,
         "params": PARAMS,

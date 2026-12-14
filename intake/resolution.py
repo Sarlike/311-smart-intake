@@ -11,6 +11,8 @@ import pandas as pd
 from intake.catalog import Option
 from intake.config import RESOLUTION_CATEGORIES_PATH, RESOLUTION_MODEL_PATHS
 
+MIN_MODEL_ROWS = 500  # fewer training rows for a category -> use its own history instead
+MAX_RATIO = 4.0  # model median more than 4x away from the category's history -> use history
 FEATURES = ["complaint_type", "descriptor", "agency", "zip", "borough", "hour", "weekday", "month"]
 CATEGORICAL = ["complaint_type", "descriptor", "agency", "zip", "borough"]
 
@@ -22,6 +24,11 @@ class ResolutionEstimate:
     p75_h: float
     typical_h: float | None
     label: str
+    source: str = "model"  # "model" or "history"
+
+
+def pair_key(complaint_type: str, descriptor: str) -> str:
+    return f"{complaint_type}|{(descriptor or '(none)').lower()}"
 
 
 def features(complaint_type, descriptor, agency, zip_code, borough, created: datetime) -> dict:
@@ -48,23 +55,35 @@ def to_frame(rows: pd.DataFrame | list[dict], categories: dict[str, list[str]]) 
 
 
 class ResolutionModel:
-    def __init__(self, boosters: dict[float, lgb.Booster], categories: dict[str, list[str]]):
+    def __init__(self, boosters: dict[float, lgb.Booster], categories: dict[str, list[str]],
+                 pair_counts: dict[str, int] | None = None):
         self.boosters = boosters
         self.categories = categories
+        self.pair_counts = pair_counts or {}
 
     @classmethod
     def load(cls) -> "ResolutionModel":
         boosters = {q: lgb.Booster(model_file=str(p)) for q, p in RESOLUTION_MODEL_PATHS.items()}
         categories = json.loads(RESOLUTION_CATEGORIES_PATH.read_text(encoding="utf-8"))
-        return cls(boosters, categories)
+        pair_counts = categories.pop("pair_counts", {})
+        return cls(boosters, categories, pair_counts)
 
     def predict(self, option: Option, zip_code: str, borough: str, created: datetime
                 ) -> ResolutionEstimate:
+        typical = None if math.isnan(option.p50_hours) else option.p50_hours
+        history = ResolutionEstimate(
+            option.p25_hours, option.p50_hours, option.p75_hours, typical_h=typical,
+            label=format_range(option.p25_hours, option.p75_hours), source="history",
+        )
+        seen = self.pair_counts.get(pair_key(option.complaint_type, option.descriptor), 0)
+        if seen < MIN_MODEL_ROWS and typical is not None:
+            return history
         row = features(option.complaint_type, option.descriptor, option.agency, zip_code,
                        borough, created)
         frame = to_frame([row], self.categories)
         hours = sorted(float(np.exp(self.boosters[q].predict(frame)[0])) for q in (0.25, 0.5, 0.75))
-        typical = None if math.isnan(option.p50_hours) else option.p50_hours
+        if typical and not 1 / MAX_RATIO <= hours[1] / max(typical, 0.01) <= MAX_RATIO:
+            return history
         return ResolutionEstimate(*hours, typical_h=typical, label=format_range(hours[0], hours[2]))
 
 
