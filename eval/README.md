@@ -18,3 +18,16 @@ operator could pick; `no_fit_reason` marks emergencies, non-311 matters and real
 matters outside the catalog; `resident_knows` holds the extra facts a simulated resident
 may use to answer a follow-up question; `tempts_invention` marks cases without an address,
 where a model might invent a location.
+
+## Choosing the shortlist method (dev set only)
+
+| dev set, 36 in-scope cases | TF-IDF | Embedding (`BAAI/bge-small-en-v1.5`) |
+|---|---|---|
+| right option in top 15, before plain-language descriptions | 69.4% | 80.6% |
+| right option in top 15, with descriptions | 88.9% | **97.2%** |
+| right option first, with descriptions | 41.7% | 44.4% |
+
+The app uses the embedding shortlist. Peak memory with the model loaded: about 334 MB.
+The plain-language descriptions (`data/option_descriptions.csv`) were drafted by the LLM in
+batches of 50, spot-checked by eye (30 random rows), and two were corrected by hand
+("Street Condition / Defective Hardware", "Obstruction / Cone").

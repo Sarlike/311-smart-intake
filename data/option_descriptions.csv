@@ -1,0 +1,585 @@
+id,description
+o001,A neighbor is playing music or hosting a party that is too loud.
+o002,The heat or hot water is not working for the entire apartment building.
+o003,"A vehicle is parked in front of a fire hydrant, blocking access."
+o004,A vehicle is parked in a spot where signs say it is not allowed.
+o005,People are playing loud music or having a party on the street or sidewalk.
+o006,A neighbor is making loud banging or pounding noises inside their apartment.
+o007,"A vehicle is parked in front of a driveway, preventing you from entering or exiting."
+o008,The heat or hot water is not working inside your specific apartment.
+o009,"A vehicle is parked on the sidewalk, making it hard for people to walk by."
+o010,An abandoned car with license plates has been left on the street for a long time.
+o011,"There is an issue with pests like mice, rats, or roaches in your building."
+o012,There is loose trash or litter on the street or sidewalk that needs cleaning.
+o013,There is a hole in the road surface that needs to be repaired.
+o014,A business is playing music that is too loud for the neighborhood.
+o015,"A vehicle is partially blocking your driveway, making it difficult to get in or out."
+o016,A group of people has set up a temporary living area on the street or sidewalk.
+o017,A commercial vehicle is parked on a residential street overnight when it should not be.
+o018,A broken-down or junk vehicle has been abandoned on the street.
+o019,There is mold growing on the walls or ceilings in your apartment.
+o020,"People are talking loudly on the street or sidewalk, disturbing the peace."
+o021,"A vehicle is parked in a crosswalk, blocking the path for pedestrians."
+o022,Someone has illegally dumped large amounts of trash or debris on the street.
+o023,A vehicle is double-parked and is blocking the flow of traffic on the street.
+o024,"The paint or plaster on your apartment wall is peeling, cracking, or falling off."
+o025,"Neighbors are talking loudly inside their apartment, disturbing others."
+o026,A street light is broken and is not providing light at night.
+o027,"The paint or plaster on your apartment ceiling is peeling, cracking, or falling off."
+o028,"The floor in your apartment is damaged, broken, or unsafe to walk on."
+o029,The traffic signal box or controller is broken or malfunctioning.
+o030,A door in your apartment or building is broken and will not close or lock properly.
+o031,There is a problem with the water supply pipes in your apartment.
+o032,Someone is using a parking permit that does not belong to them or is using it incorrectly.
+o033,A person who appears to be homeless needs assistance or outreach services.
+o034,A car or truck is playing music so loudly that it is disturbing the neighborhood.
+o035,The sidewalk has not been cleared of snow or ice after a storm.
+o036,The area where garbage or recycling is stored in your building is dirty or unsanitary.
+o037,"There is a heavy, constant leak of water coming from a pipe or fixture."
+o038,"A vehicle is parked in a designated bike lane, blocking cyclists."
+o039,You have seen a rat or signs of rats in or around your building.
+o040,The sink or basin in your apartment is leaking or not draining properly.
+o041,A food vendor is operating in a way that is causing a mess or blocking the sidewalk.
+o042,"There is a slow, steady drip of water coming from a pipe or fixture."
+o043,There is graffiti painted on a wall or property that needs to be removed.
+o044,A vehicle is double-parked and is blocking another car from moving.
+o045,You need to report a non-emergency police matter that does not fit other categories.
+o046,"The frame around your window is broken, loose, or letting in air."
+o047,You have witnessed people using illegal drugs out in the open.
+o048,A building or space is being used for housing when it is not legally allowed to be.
+o049,The bathtub or shower in your apartment is leaking or not working correctly.
+o050,A tree branch or limb has broken off and fallen onto the street or sidewalk.
+o051,Report a driver of a car service or ride-share vehicle for unprofessional behavior when you are not a passenger.
+o052,Report a car or truck driver who is honking their horn excessively or unnecessarily.
+o053,Report that your stove or oven is broken and needs repair by your landlord.
+o054,Report a dangerous hole or sinkhole that has suddenly opened up in the street.
+o055,Report a helicopter flying in a way that is causing a noise disturbance.
+o056,Report that the only elevator in your building is broken and there is no other way to get to your floor.
+o057,Report a vehicle parked on the street with a license plate that is covered or unreadable.
+o058,Report someone asking for money in a public space.
+o059,Report that the city failed to pick up your household trash on the scheduled day.
+o060,Report someone setting off illegal fireworks in your neighborhood.
+o061,"Report that your building's doorbell, buzzer, or intercom system is not working."
+o062,"Report that your toilet is broken, leaking, or not flushing properly."
+o063,"Report a section of the sidewalk that is cracked, uneven, or otherwise damaged."
+o064,Request help with sidewalk damage caused by city-planted street tree roots.
+o065,Report a city-planted tree that is dead or dying after being in the ground for more than two years.
+o066,Report a vehicle that is left running while parked for an unnecessary amount of time.
+o067,Report that your refrigerator is broken or not keeping food cold.
+o068,Report that the city failed to pick up your compost or organic waste on the scheduled day.
+o069,Report that the kitchen or bathroom cabinets in your apartment are broken or falling apart.
+o070,Report construction work being done at a property without the required building permits.
+o071,"Report that one of the elevators in your building is broken, even if others are still working."
+o072,Report that your apartment has no electricity or power.
+o073,Report broken or damaged outdoor structures like benches or fences in a city park.
+o074,Report a sidewalk that has been cited for a violation but has not been repaired.
+o075,Report a street vendor who is selling items other than food without proper authorization.
+o076,Report a person who appears to be homeless and in need of long-term assistance.
+o077,Report that your apartment has no cooking gas for your stove.
+o078,"Someone put cones, chairs or other objects in the street to save a parking spot or block the curb."
+o079,Report an electrical outlet or light switch in your apartment that is broken or sparking.
+o080,Report tree branches that are overgrown and hitting the side of your building.
+o081,Report someone who is on private property without permission.
+o082,Report loud music or a noisy party happening inside a public park.
+o083,Report that the lights in your apartment are not working.
+o084,Report a tree branch that is cracked and looks like it is about to fall.
+o085,Report loud banging or pounding noises coming from a nearby business.
+o086,Report someone smoking in an area where it is prohibited by law.
+o087,Report that a street has not been cleared of snow or ice.
+o088,Report that a tree has fallen down and is blocking the street or sidewalk.
+o089,Report a damp spot on your wall or ceiling that suggests a water leak.
+o090,Report a negative experience you had as a passenger in a yellow taxi or for-hire vehicle.
+o091,Report a neighbor who is playing their television at an excessively loud volume.
+o092,Report a vehicle parked on the street using temporary or fake paper license plates.
+o093,"A manhole cover, grate or other metal hardware in the roadway is broken, loose, missing or sticking up."
+o094,"Report conditions at a property, such as trash buildup, that are attracting rats or mice."
+o095,Report construction work happening in an occupied apartment building without a permit.
+o096,Report trash or recycling bags that are blocking the sidewalk or street.
+o097,Report a section of the curb that is broken or crumbling.
+o098,Report construction noise that is happening outside of allowed hours.
+o099,Report an animal that appears to be neglected or mistreated by its owner.
+o100,Report that the street sweeper did not clean your street as scheduled.
+o101,The lights in your apartment or common areas are not working.
+o102,People are talking loudly outside a business and disturbing the peace.
+o103,The walk signal for pedestrians at an intersection is broken or not working.
+o104,"Your radiator is leaking, banging, or failing to provide heat."
+o105,There is trash or litter scattered around a public park.
+o106,Tree branches are hanging too low and blocking the street for cars.
+o107,Construction equipment or materials are blocking the street.
+o108,Trash or recycling bags are not tied up or are spilling onto the sidewalk.
+o109,Someone has illegally glued or taped a poster or sign to public property.
+o110,A bus is parked in an area where it is not authorized to lay over.
+o111,A traffic light bulb is burnt out or the signal is not working.
+o112,"The city failed to pick up your large, bulky trash items."
+o113,Your apartment is missing a working smoke detector.
+o114,People are repeatedly dumping trash in the same spot illegally.
+o115,"The city missed your scheduled pickup for paper, metal, glass, or plastic recycling."
+o116,The ventilation system in your building is broken or not working properly.
+o117,"The sidewalk shed or scaffolding is missing, broken, or unsafe."
+o118,There is a dead cat on the street that needs to be removed.
+o119,A recent repair to the street has failed and the road is damaged again.
+o120,A truck is driving on a street where large trucks are not allowed.
+o121,Weeds or tall grass are growing on the sidewalk or curb.
+o122,A restaurant or food shop has pests or is not keeping their garbage area clean.
+o123,Someone is drinking alcohol in a public space.
+o124,There is sewage backing up or leaking in your building.
+o125,"The road is full of deep cracks, holes, or is very bumpy."
+o126,The frame around your door is broken or not closing properly.
+o127,A tree is leaning dangerously or has been uprooted.
+o128,"The building's boiler is broken, unsafe, or lacks the required permits."
+o129,There is exposed or faulty electrical wiring in your home.
+o130,You have seen a rat or mouse in a public park.
+o131,"You feel your building shaking or vibrating, making you worry about its safety."
+o132,Construction materials are blocking the sidewalk so people cannot walk by.
+o133,Cars are consistently driving much faster than the speed limit on your street.
+o134,You need a kit to test your water or paint for lead.
+o135,"A city tree looks sick, is dying, or is in poor health."
+o136,The city missed your scheduled pickup for paper recycling.
+o137,A commercial vehicle is being stored on the street overnight.
+o138,You smell strange chemical odors or gases in your building or neighborhood.
+o139,There are dead or broken branches in a tree that could fall.
+o140,"The fire escape on your building is blocked, broken, or unsafe."
+o141,There is dog waste left on the sidewalk or street.
+o142,You have a complaint about a taxi driver that does not involve being a passenger.
+o143,Your apartment is missing a required carbon monoxide detector.
+o144,You left your bag or wallet in a taxi and need to report it lost.
+o145,A building is being used for something illegal or without the proper occupancy permit.
+o146,A dog is running around a park without a leash in an area where it is required.
+o147,A window pane in your apartment is broken or missing.
+o148,Construction work is happening after hours when it is not allowed.
+o149,Construction work is being done that does not match the approved plans or permits.
+o150,"You see signs of rats or mice, like droppings or holes, in or near your building."
+o151,Traffic is backed up and not moving at an intersection or on a street.
+o152,A steel plate covering a hole in the street rattles or bangs when cars drive over it.
+o153,Tree branches are growing into or touching overhead power lines.
+o154,People are using illegal drugs inside a building.
+o155,"The safety guard on a window is broken or missing, which is a danger to children."
+o156,There is a large hole in the pavement on a highway.
+o157,A fire hydrant is leaking or running water onto the street.
+o158,The street sweeper did not clean the street as scheduled.
+o159,The building superintendent or janitor is not performing their duties or is unavailable.
+o160,Trash and recycling are mixed together instead of being separated properly.
+o161,"The city failed to pick up your metal, glass, or plastic recycling."
+o162,You suspect an animal is being mistreated or neglected.
+o163,Someone has created an illegal driveway or curb cut on their property.
+o164,The storm drain in the street is blocked with trash or debris.
+o165,You or someone you know got sick after eating at a restaurant.
+o166,The city did not pick up large items meant for recycling.
+o167,A construction site is missing a fence or has one that is not secure.
+o168,Construction work is continuing at a site that has been ordered to stop.
+o169,"The curb has been damaged, painted, or marked up by someone."
+o170,"Electrical wires are exposed or damaged, creating a fire or shock hazard."
+o171,Grass or weeds in a public park or area have grown too tall.
+o172,"Required building signs, such as emergency exit or address signs, are missing."
+o173,Sewage is backing up into a home or onto the street.
+o174,The water coming out of your tap is discolored or looks dirty.
+o175,Trash was put out on the sidewalk too early or too late for collection.
+o176,A bicycle has been left chained to a public pole or property for a long time.
+o177,A property is being used to store vehicles in a way that violates zoning laws.
+o178,You had a negative experience with a taxi or for-hire vehicle driver.
+o179,The ventilation system in a building is not working or is causing air quality issues.
+o180,A public trash basket is damaged and needs to be replaced.
+o181,A residential building is being used illegally as a hotel.
+o182,A new public trash basket is needed at a specific location.
+o183,A business is blocking the sidewalk by displaying merchandise outside.
+o184,The accessible pedestrian signal for people with visual impairments is not working.
+o185,The elevator in your building is broken or not being maintained properly.
+o186,You have a complaint about a tow truck company's service or fees.
+o187,People at a house of worship are talking loudly and causing a noise disturbance.
+o188,Trash was left on the curb without being placed in a proper bin.
+o189,There is a water leak coming from a pipe or the street.
+o190,An outdoor dining setup is blocking the sidewalk for pedestrians.
+o191,A steam pipe or radiator in your building is leaking or broken.
+o192,You left your phone or other electronics in a taxi or for-hire vehicle.
+o193,A detached trailer is parked illegally on the street.
+o194,A dog is running around in public without a leash.
+o195,A fire hydrant is fully open and wasting a large amount of water.
+o196,People in a public park are talking loudly and disturbing others.
+o197,The branches of a city tree have been damaged or broken.
+o198,A dog is barking excessively and causing a noise problem.
+o199,The trunk of a city tree has been damaged or vandalized.
+o200,Drivers are racing their cars against each other on the street.
+o201,"An exit door in a building is locked, blocked, or missing, making it impossible to escape during an emergency."
+o202,Someone has left their trash in front of a house or apartment building that is not their own.
+o203,A dog on private property is creating an unsanitary mess.
+o204,There is a buildup of pigeon droppings that is causing an unsanitary condition.
+o205,"You have a complaint about a non-food retail store, such as a clothing shop or electronics store."
+o206,"A street sign is damaged, missing, or in an unknown condition and needs repair."
+o207,"The mailbox in your apartment building is broken, missing, or otherwise not working properly."
+o208,Construction machinery is making an excessive or illegal amount of noise.
+o209,"A park facility or building is left open or unsecured, posing a safety risk."
+o210,"There is a strong, unpleasant smell of sewage inside a building."
+o211,You saw a pet or animal inside a place that serves or sells food.
+o212,You suspect an animal is being physically harmed or tortured.
+o213,A traffic light for vehicles is not working correctly.
+o214,Someone is urinating in a public space.
+o215,The actual light housing or signal head on a traffic pole is damaged or broken.
+o216,You have a concern about the safety or operation of a day care facility.
+o217,"A loud alarm, such as a car or building alarm, has been ringing for too long."
+o218,A fire hydrant on the street is leaking or spraying water.
+o219,A vacant lot is filled with trash and needs to be cleaned up.
+o220,A business is operating in a residential area where it is not allowed to be.
+o221,Tree branches are overgrown and are rubbing against or tangling in phone or cable wires.
+o222,"You have a complaint about a local bodega, deli, or convenience store."
+o223,A park facility is not following its posted hours of operation.
+o224,There is a dead raccoon on the street or sidewalk that needs to be removed.
+o225,There is an issue with the air quality inside a building that is not covered by other categories.
+o226,A pile of wood debris has been left behind and needs to be cleared away.
+o227,The street is flooding because the sewer system is not draining properly.
+o228,There is an accumulation of dirt or gravel on the street or sidewalk.
+o229,There is graffiti or other vandalism on park property.
+o230,There is a dead rat or mouse on the street or sidewalk that needs removal.
+o231,A sanitation worker or driver is acting unprofessionally or behaving inappropriately.
+o232,"A non-residential building, like an office or store, does not have enough heat."
+o233,Plumbing fixtures are failing to drain water properly or are leaking.
+o234,"Snow or ice has not been cleared from a park area, making it slippery."
+o235,People are selling goods in a park without the required license.
+o236,"Someone is blocking a path or area in a park, preventing others from using it."
+o237,A public trash basket on the street is full and overflowing with garbage.
+o238,You bought food from a store or restaurant that was spoiled or rotten.
+o239,You have a complaint about the service or practices at a restaurant.
+o240,"The stairs in your apartment building are broken, loose, or otherwise unsafe."
+o241,A building has an exhaust vent that is installed illegally or is not working properly.
+o242,There is broken glass on the sidewalk or street that poses a safety hazard.
+o243,You have a complaint about a supermarket or grocery store.
+o244,You smell strong exhaust fumes from a vehicle that has been idling for too long.
+o245,You have seen a mouse inside a building.
+o246,A business is not disposing of its commercial waste correctly.
+o247,A construction site has left an excessive amount of trash or debris on the sidewalk.
+o248,The paint or plaster around a window frame in your apartment is damaged or peeling.
+o249,"A water main pipe under the street has burst, causing water to leak out."
+o250,"Someone is riding a bike, rollerblades, or a skateboard in a way that is dangerous or prohibited."
+o251,Report a shop selling cannabis without a legal license.
+o252,Multiple street lights on a block are not turning on at night.
+o253,A parking regulation sign is missing from its post.
+o254,Construction materials or debris are falling or look like they might fall from a building.
+o255,"A vacant building is left open and unsecured, allowing people to enter."
+o256,A parking meter is broken and will not accept payment.
+o257,A dead bird needs to be removed from the street or sidewalk.
+o258,"A parking regulation sign is bent, broken, or unreadable."
+o259,A business is illegally displaying merchandise on the sidewalk outside their store.
+o260,"Report a problem with a parking garage or lot, such as overcharging or safety issues."
+o261,An injured wild animal needs help in a city park.
+o262,A dumpster is filled past its capacity and trash is spilling out.
+o263,Report an issue regarding a restaurant's health inspection letter grade.
+o264,An air conditioner or ventilation system is making too much noise.
+o265,Garbage was spilled on the street or sidewalk during a collection pickup.
+o266,The roots of a city tree have been damaged or cut.
+o267,"The radiator in your apartment is broken, leaking, or not working properly."
+o268,A cable connected to a traffic signal is hanging down or damaged.
+o269,Tree branches are blocking the light from a street lamp.
+o270,Your building does not have a proper area for storing trash and recycling.
+o271,Report a cannabis shop that is selling products to people under 21.
+o272,The door or door frame in your apartment is broken or damaged.
+o273,The metal post holding up a traffic signal is damaged or leaning.
+o274,Construction work is creating excessive dust that is affecting your air quality.
+o275,"A sign is blocking the sidewalk or street, causing an obstruction."
+o276,"A business has installed a sign, awning, or marquee without the required permit."
+o277,"Report a problem with a car service company, such as poor service or billing issues."
+o278,The digital pedestrian signal unit is broken or not working.
+o279,The pedestrian crossing light is broken or not working.
+o280,A street sign is loose and dangling from its post.
+o281,Plumbing work is being done without the necessary permits or safety inspections.
+o282,"You tried to pay for parking, but the meter did not register your coins or card."
+o283,A city tree was cut down or removed without permission.
+o284,The cabinets in your apartment are broken or in need of repair.
+o285,A single room occupancy building is undergoing illegal work or is being used improperly.
+o286,A vehicle is playing music at a volume that is too loud.
+o287,Multiple lamps on a traffic signal are not working correctly.
+o288,A dumpster is placed in a way that blocks the sidewalk or traffic.
+o289,There is litter or trash scattered along a highway.
+o290,A tree that was planted within the last two years is dying or dead.
+o291,A dead opossum needs to be removed from the street or sidewalk.
+o292,"A stop sign is damaged, bent, or hard to see."
+o293,Report an item you lost while riding in a taxi or for-hire vehicle.
+o294,"A building owner is failing to maintain the property, leading to unsafe conditions."
+o295,Used medical syringes were found discarded on the ground.
+o296,There is a plumbing leak or defect in a building that is not being fixed.
+o297,Request to have a new tree planted in front of your address.
+o298,Construction work is being done without protecting the neighboring buildings.
+o299,A dead animal other than a bird or opossum needs to be removed.
+o300,Report an issue with a vendor selling goods at a street fair.
+o301,A cat on private property is creating an unsanitary or unhealthy situation.
+o302,A parking or traffic sign is loose and hanging dangerously from its post.
+o303,There is a dead squirrel on the street or sidewalk that needs removal.
+o304,Construction site conditions are putting workers in immediate danger.
+o305,A street sign is missing from its post and needs to be replaced.
+o306,A food cart is not storing or protecting its food properly.
+o307,An animal is being kept without proper shelter or protection from the elements.
+o308,The ramp on the sidewalk corner is broken and difficult for pedestrians to use.
+o309,Drivers are repeatedly ignoring a stoplight at a specific location.
+o310,A business is selling tobacco products in a way that violates city rules.
+o311,A section of the sidewalk has caved in or collapsed.
+o312,A food vendor is using equipment that appears broken or unsafe.
+o313,You suspect the food served at a restaurant or shop is contaminated.
+o314,A house of worship is playing music or hosting a party that is too loud.
+o315,An indoor facility or structure in a park is in need of maintenance.
+o316,There is graffiti on public or private property that needs to be cleaned.
+o317,A parking meter is broken and failed to provide a receipt for payment.
+o318,A heavy steel plate in the street has shifted out of place.
+o319,A food worker is handling food with their bare hands instead of using gloves or utensils.
+o320,There is a dead animal located inside a public park.
+o321,The painted lines or markings on the street are missing after recent repaving.
+o322,A food vendor is behaving in an unsanitary or inappropriate way while working.
+o323,The city failed to pick up your regular trash or large bulky items.
+o324,A stop sign is loose and dangling from its post.
+o325,The painted lines or markings on the street have faded and are hard to see.
+o326,A manhole cover is overflowing with sewage or water.
+o327,A construction dumpster is blocking the street or causing an issue.
+o328,A park recreation center is in need of repairs or maintenance.
+o329,The pedestrian signal lights are broken or not working correctly.
+o330,"A fire hydrant is broken, leaking, or not working properly."
+o331,Overgrown tree branches are blocking a traffic sign or signal.
+o332,Construction work is creating lead dust in common areas of a building.
+o333,A food vendor is not keeping their food at the required safe temperature.
+o334,You want to report a negative experience you had as a passenger in a taxi.
+o335,There is a sewage leak occurring inside a building.
+o336,The setup of an outdoor dining area is blocking the sidewalk or street improperly.
+o337,Your building or home has no running water.
+o338,A lamppost has been knocked down and is lying on the ground.
+o339,You are concerned about the presence of asbestos in your building or area.
+o340,You have a complaint regarding the service or quality at a car wash.
+o341,"Hardware on the sidewalk, like a utility cover, is broken or dangerous."
+o342,A commercial vehicle is repeatedly honking its horn and causing a noise disturbance.
+o343,Someone is barbecuing in a park area where it is not allowed.
+o344,There is a piece of metal sticking out of the curb that could cause injury.
+o345,The light fixture on a lamppost is loose and hanging down.
+o346,Someone is smoking in a park area where it is prohibited.
+o347,Illegal stickers or decals have been posted on public property.
+o348,The noise from a jackhammer is excessive and disturbing.
+o349,"A bicycle has been chained to a tree, which can damage the bark."
+o350,"A tree trunk is split, which could be a safety hazard."
+o351,A street light is turned on during the daytime.
+o352,The metal drain cover in the street has sunk below the level of the road.
+o353,Someone is using playground equipment in a way that is dangerous to others.
+o354,"You found a non-food item, like plastic or glass, inside your restaurant meal."
+o355,You have a complaint about a problem or unfair practice at a hotel or motel.
+o356,The traffic signal specifically for bicycles is broken or not working correctly.
+o357,Report whether an outdoor dining setup is currently active or has been abandoned.
+o358,A food business is operating without the required health permits or licenses.
+o359,You left your clothing or glasses behind in a taxi or for-hire vehicle.
+o360,The kitchen or food preparation area at a restaurant appears unsanitary.
+o361,The stop sign at an intersection is missing.
+o362,You have a dispute or complaint regarding a used car dealership.
+o363,There is a dead dog on the street that needs to be removed.
+o364,Request an inspection to investigate a potential building code violation.
+o365,Lawn care equipment like leaf blowers or mowers are making too much noise.
+o366,You have a complaint about a contractor you hired for home repairs.
+o367,The fire sprinkler system in your apartment building is broken or missing.
+o368,Three or more people got sick after eating at the same restaurant.
+o369,The wires inside a street lamppost are exposed and could be dangerous.
+o370,A mattress or box spring was left on the curb without being wrapped in plastic.
+o371,The metal door at the base of a traffic signal pole is missing or open.
+o372,There is a foul smell coming from the sewer or catch basin.
+o373,The traffic signal light itself is not working properly.
+o374,A business is serving alcohol to someone who is underage.
+o375,A sanitation truck or worker is making excessive noise.
+o376,A street name sign attached to a pole is loose and hanging down.
+o377,There is an unusually large number of mosquitoes in your area.
+o378,A street light is constantly turning on and off.
+o379,There is an electrical issue with the underground wiring for a traffic signal.
+o380,A business has left their trash on the sidewalk in front of your home.
+o381,You have a complaint about the service or equipment at a laundromat.
+o382,A city-issued notice or order posted on a building has been removed or tampered with.
+o383,The physical structure of a street lamppost is damaged or bent.
+o384,"An illegal advertisement, billboard, or poster has been put up."
+o385,Food at a restaurant is not being kept at the proper safe temperature.
+o386,A food cart is producing excessive smoke or unpleasant odors.
+o387,An e-scooter is parked in a way that blocks the sidewalk or is abandoned.
+o388,Bright lights from a parking lot are shining directly into your building.
+o389,A wall or retaining wall is bulging or has visible cracks.
+o390,You have a complaint about your landlord or a real estate agent.
+o391,Someone who is not a professional beekeeper is keeping bees or wasps.
+o392,Request a search to locate a catch basin that is covered or hidden.
+o393,There is debris left on the street following a car accident.
+o394,A demolition project is being conducted in an unsafe manner.
+o395,A manufacturing plant is creating too much noise for the neighborhood.
+o396,There is graffiti on a highway structure.
+o397,A street light is too dim to properly light the area.
+o398,Someone is keeping a rooster as a pet in the city.
+o399,A fire hydrant is leaning over or is completely missing.
+o400,A street name sign attached to a pole is damaged.
+o401,"The bus stop sign is bent, broken, or otherwise damaged."
+o402,A bicycle has been left locked to a public bike rack for a long time and appears abandoned.
+o403,"A manhole cover is missing from the street, creating a dangerous open hole."
+o404,"A food worker is not following proper hygiene practices, such as not washing their hands."
+o405,The roof of a residential building is damaged or leaking.
+o406,A section of the highway has collapsed or caved in.
+o407,There is a gas pipe or hook-up in a building that is illegal or not working safely.
+o408,The visor on a traffic signal light is broken or missing.
+o409,There is an issue with an animal other than a dog or cat on private property.
+o410,The glass panels on a bus stop shelter are shattered or broken.
+o411,Lead dust from construction work is getting into common areas or apartments.
+o412,An animal is being kept tied up or chained in a way that seems abusive.
+o413,You lost an item while riding the ferry and need help finding it.
+o414,A bus stop shelter is covered in graffiti or is very dirty.
+o415,There is standing water on a property that needs to be reported.
+o416,Someone has illegally posted flyers or handbills on public property.
+o417,The light bulb is missing from a street lamp.
+o418,A restaurant's bathroom is not clean or is not working properly.
+o419,You have a complaint about a purchase or service at a clothing or shoe store.
+o420,A wireless traffic signal is not working correctly.
+o421,You want to report a driver of a for-hire vehicle for non-passenger related issues.
+o422,You believe you became sick after drinking tap water.
+o423,You have a complaint about a pharmacy or drug store.
+o424,"You have a complaint about a barber shop, beauty salon, or nail salon."
+o425,A street lamppost is leaning and looks like it might fall.
+o426,You suspect illegal or suspicious activity at a cannabis retail shop.
+o427,There is mold in a public area of a building.
+o428,A tree stump left in the ground needs to be removed.
+o429,A street lamppost is completely missing from its location.
+o430,The street cleaning sign is damaged or unreadable.
+o431,Someone is cutting or pruning a public tree without permission.
+o432,There are insects or pests around a mobile food cart.
+o433,You smell a strange chemical odor that might be hazardous.
+o434,A food establishment is not handling or storing food safely.
+o435,You have a complaint about the sale of e-cigarettes.
+o436,The street cleaning sign is missing from the street.
+o437,Lead dust from nearby construction is blowing into your apartment.
+o438,The street name sign attached to a pole is missing.
+o439,Construction work is creating an excessive amount of dust in the air.
+o440,The street cleaning sign is hanging loosely and might fall.
+o441,A food establishment is producing a bad or overwhelming odor.
+o442,A swimming pool is not being maintained and is becoming a health hazard.
+o443,"Asbestos is being disturbed during construction, which is a health risk."
+o444,There is human waste found inside a building.
+o445,A privately owned public space is not following the rules for public access.
+o446,There is broken glass in a park or public facility.
+o447,The pavement outside a building is cracked or in poor condition.
+o448,A water meter is broken or leaking water.
+o449,You want to request a new bus stop shelter at a specific location.
+o450,A construction dumpster is blocking the sidewalk or is placed improperly.
+o451,The road surface is deteriorating or has general damage from normal use.
+o452,"A fire hydrant is leaking, broken, or being used improperly."
+o453,A one-way street sign is damaged or bent.
+o454,An outdoor dining structure is blocking a street zone where it should not be.
+o455,The metal box controlling the traffic lights is damaged or open.
+o456,The bracket holding a traffic signal in place is broken or loose.
+o457,A bar or restaurant is serving alcohol after their legal closing time.
+o458,A sanitation truck is being driven in a dangerous or reckless manner.
+o459,"A metal grate on the sidewalk is broken, loose, or creates a tripping hazard."
+o460,You have a dispute or issue with a storage warehouse business.
+o461,The access door at the bottom of a lamppost is missing or left open.
+o462,A private garbage truck is making excessive noise while collecting trash.
+o463,Water is leaking or flooding into your basement.
+o464,The water pressure in your home or building is unusually low.
+o465,"You spotted a wild animal, such as a raccoon or coyote, in a park."
+o466,There is an issue with the power supply or wiring for a street light.
+o467,Strong or unpleasant cooking smells from a restaurant are affecting the area.
+o468,You are bothered by the noise from an NYPD helicopter.
+o469,"A store has placed merchandise on the sidewalk, blocking pedestrian access."
+o470,The light lens on a traffic signal is broken or missing.
+o471,"A gas station pump is broken, inaccurate, or not working properly."
+o472,A public trash basket is being used for household or commercial waste.
+o473,A building is being occupied even though officials ordered it to be vacated.
+o474,There is a puddle of standing water that could attract mosquitoes.
+o475,"A public bike rack is damaged, bent, or loose in the ground."
+o476,"There are stray domestic animals, like cats or dogs, in a park."
+o477,You had a negative experience as a passenger in a green taxi.
+o478,You have a complaint regarding a purchase or service at a furniture store.
+o479,You have a complaint regarding a purchase or service at an electronics store.
+o480,There is a dead animal on the highway that needs to be removed.
+o481,Trash containers were left on the sidewalk long after the collection was finished.
+o482,Mold is being cleaned up in an unsafe way that spreads spores.
+o483,A commercial space is being illegally converted into residential housing.
+o484,"A rain garden is overgrown, damaged, or not draining properly."
+o485,You suspect an adult establishment is operating in an unauthorized area.
+o486,There is an accumulation of animal waste in a park.
+o487,An ice cream truck is playing music that is too loud or at the wrong time.
+o488,Someone is illegally trapping or removing wildlife from a park.
+o489,The door to the dumbwaiter in your building is broken or missing.
+o490,There is a pothole on a bridge that needs repair.
+o491,A small dumpster is being left on the street without a cover.
+o492,A boat is making excessive noise on the water.
+o493,You are bothered by the noise from a news helicopter.
+o494,The painted lines or markings on the highway are faded or missing.
+o495,You need a police report for graffiti damage on your property.
+o496,A street name sign hanging over an intersection is loose or dangling.
+o497,The sign marking a bus stop is missing.
+o498,The tap water has an unusual smell or taste.
+o499,A culvert or drainage pipe is blocked or damaged.
+o500,A cannabis shop is located too close to a school.
+o501,The crash cushion or impact attenuator on the road is damaged or broken.
+o502,Report an issue with a pedicab driver or their vehicle.
+o503,The light fixture or lamp head on a street light is broken or damaged.
+o504,"The street light fixture is crooked, tilted, or pointing in the wrong direction."
+o505,"Report a problem with a cell phone store, such as unfair sales or service issues."
+o506,The pedestrian crossing signal or flashing light is not working correctly.
+o507,Report a consumer issue with a large department store or retail chain.
+o508,Report concerns about the cleanliness or safety of a food preparation area.
+o509,A one-way street sign is loose and hanging dangerously from its post.
+o510,"Report a taxi driver for non-passenger related issues, like reckless driving."
+o511,"A vacant lot is filled with trash, bricks, or other construction waste."
+o512,The protective barriers for an outdoor dining area are damaged or unsafe.
+o513,A sanitation truck is idling unnecessarily or blocking traffic flow.
+o514,Report a problem with a car rental company regarding billing or service.
+o515,Plumbing work is being done by someone who is unlicensed or working illegally.
+o516,A business is playing television at a volume that is too loud.
+o517,Report the presence of poison ivy growing in a public area.
+o518,"Report a green taxi driver for non-passenger related issues, like traffic violations."
+o519,The building's fire sprinkler system is not working or is insufficient.
+o520,The traffic signal messenger or communication system is malfunctioning.
+o521,"A newspaper box on the sidewalk is damaged, abandoned, or blocking the path."
+o522,A business is keeping or selling animals without the required city permit.
+o523,A speed limit sign is loose and hanging dangerously from its post.
+o524,Construction work is changing the natural slope of the land or water drainage.
+o525,"There is a strong, unpleasant smell caused by a large number of pigeons."
+o526,"A hanging scaffold is dangerous, lacks a permit, or appears to be installed incorrectly."
+o527,A food business is operating without the necessary health permits or licenses.
+o528,An animal is trapped inside a parked car and appears to be in distress.
+o529,"The door or hatch leading to the roof is broken, unlocked, or missing."
+o530,Construction safety netting or guard rails are missing or damaged on a building.
+o531,Report a mechanical or safety issue with a yellow taxi vehicle.
+o532,The real-time traffic information sign is not displaying messages correctly.
+o533,Someone is biking or rollerblading in an area of the park where it is prohibited.
+o534,A food cart or truck is operating without a valid permit or license.
+o535,A bus stop sign is loose and hanging dangerously from its post.
+o536,"The bus stop shelter is damaged, broken, or covered in graffiti."
+o537,Excavation work is causing the ground under a neighboring building to become unstable.
+o538,Report a consumer issue with a store that sells used or second-hand goods.
+o539,"The junction box for traffic signals is open, damaged, or exposed."
+o540,Report a problem with a shipping or delivery company regarding lost or damaged items.
+o541,Report a complaint about a residential rental agency or broker.
+o542,The lighting inside a bus stop shelter is broken or not working.
+o543,Report a problem with a third-party food delivery app or service.
+o544,A discarded refrigerator or freezer is left on the street with the door still attached.
+o545,Someone is illegally selling pets out of their private home.
+o546,The access panel or door at the base of a lamppost is missing or open.
+o547,"Report a complaint about a car service company, such as a black car base."
+o548,Someone is keeping an illegal or prohibited animal as a pet.
+o549,A cellar door on the sidewalk is left open or is not properly secured.
+o550,A tattoo artist is performing work without a valid city license.
+o551,"Report an issue with a food cart or truck, such as unfair pricing or poor service."
+o552,Report concerns about products sold at a cannabis retail store.
+o553,Report a puddle of water that is blocking the sidewalk.
+o554,Report a damaged or missing guard rail along a street.
+o555,Report a spill of dangerous chemicals that needs immediate cleanup.
+o556,Report a container holding more than five gallons of water that could attract mosquitoes.
+o557,Report unsafe or improper behavior by a for-hire vehicle driver when you are not a passenger.
+o558,Report that your building's boiler is broken or not providing heat and hot water.
+o559,Report a damaged or unsafe staircase located on a public sidewalk.
+o560,Report that the access door on a street light pole is open or hanging off.
+o561,Report concerns about the cleanliness of dishes or utensils at a restaurant.
+o562,Report that a street light fixture is missing from the pole.
+o563,Report that a LinkNYC kiosk is broken or damaged.
+o564,Report that a large flood light on a street pole is not working.
+o565,Report a negative experience you had as a passenger in a for-hire vehicle.
+o566,Report thick or unusual smoke coming from a building's chimney or vent.
+o567,Report a sewer or plumbing backup issue inside your apartment building.
+o568,Report a problem with a convenience store located inside a gas station.
+o569,"Report a problem with a ticket seller, such as being overcharged or misled."
+o570,Report a dangerous metal stump left behind after a street sign was removed.
+o571,Request a new electrical service connection from Con Edison for a street light.
+o572,"Report a maintenance issue at a public beach, pool, or sauna facility."
+o573,Report a general complaint regarding ferry service or operations.
+o574,"Report a problem with a dry cleaner, such as damaged clothing or pricing issues."
+o575,Report that a porch or balcony on your building is damaged or unsafe.
+o576,Report a vehicle that is emitting excessive or dark smoke from its exhaust.
+o577,Report a concern regarding a summer camp program for children.
+o578,Report that an ATM is blocking the sidewalk and making it hard to walk.
+o579,Report youth playing in an area that is dangerous or inappropriate.
+o580,Report that the door lock on a traffic signal control box is broken.
+o581,Submit a compliment for a taxi driver who provided excellent service.
+o582,Report illegal advertisements or flyers posted on a building.
+o583,"Report a public bench that is broken, leaning, or loose."
+o584,"Report a problem with the equipment inside a for-hire vehicle, like a broken seatbelt."
