@@ -11,12 +11,12 @@ import duckdb
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from intake.config import DATA, MIN_PAIR_COUNT, WAREHOUSE_PATH
+from intake.config import ACTIVE_SINCE, DATA, MIN_PAIR_COUNT, WAREHOUSE_PATH
 
 OPTIONS_SQL = """
 with raw as (
     select complaint_type, coalesce(descriptor, '(none)') as descriptor_raw, agency,
-           resolution_hours, is_kpi_eligible
+           resolution_hours, is_kpi_eligible, created_at
     from fct_service_requests
     where complaint_type is not null
 ),
@@ -28,13 +28,17 @@ spellings as (
     group by 1, 2
 ),
 pairs as (
-    select r.complaint_type, s.descriptor, r.agency, r.resolution_hours, r.is_kpi_eligible
+    select r.complaint_type, s.descriptor, r.agency, r.resolution_hours, r.is_kpi_eligible,
+           r.created_at
     from raw r
     join spellings s on s.complaint_type = r.complaint_type and s.key = lower(r.descriptor_raw)
 ),
 counts as (
     select complaint_type, descriptor, count(*) as n_requests
-    from pairs group by 1, 2 having count(*) >= $min_count
+    from pairs group by 1, 2
+    having count(*) >= $min_count
+       -- the city renamed some categories mid-2026; only suggest ones still in use
+       and max(created_at) >= cast($active_since as timestamp)
 ),
 agency_counts as (
     select complaint_type, descriptor, agency, count(*) as n
@@ -79,11 +83,14 @@ order by z.zip
 
 
 def build(
-    con: duckdb.DuckDBPyConnection, out_dir: Path, min_count: int = MIN_PAIR_COUNT
+    con: duckdb.DuckDBPyConnection,
+    out_dir: Path,
+    min_count: int = MIN_PAIR_COUNT,
+    active_since: str = ACTIVE_SINCE,
 ) -> tuple[int, int]:
     """Write options.parquet and zips.parquet into out_dir; return (options, zips) counts."""
     out_dir.mkdir(parents=True, exist_ok=True)
-    options = con.execute(OPTIONS_SQL, {"min_count": min_count}).df()
+    options = con.execute(OPTIONS_SQL, {"min_count": min_count, "active_since": active_since}).df()
     if len(options) > 999:
         raise ValueError("ids are 3 digits; more than 999 options")
     options.to_parquet(out_dir / "options.parquet", index=False)

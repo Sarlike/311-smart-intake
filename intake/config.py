@@ -26,6 +26,7 @@ WAREHOUSE_PATH = Path(
 RDD_CONF = 0.07  # photo-level threshold chosen in the road damage detector project
 SHORTLIST_K = 15
 MIN_PAIR_COUNT = 200
+ACTIVE_SINCE = "2026-09-01"  # options must still be in use (data ends 2026-12-07)
 DESC_MIN = 10
 DESC_MAX = 1000
 SESSION_LIMIT = 10

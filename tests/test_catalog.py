@@ -7,8 +7,8 @@ from build.build_catalog import build
 from intake.catalog import Option, card_text, load_catalog, load_zips
 
 
-def _rows(ctype, desc, agency, n, hours=10.0):
-    return [(ctype, desc, agency, hours + i % 7, True) for i in range(n)]
+def _rows(ctype, desc, agency, n, hours=10.0, created="2026-11-01"):
+    return [(ctype, desc, agency, hours + i % 7, True, pd.Timestamp(created)) for i in range(n)]
 
 
 @pytest.fixture
@@ -22,10 +22,14 @@ def warehouse(tmp_path):
         + _rows("Graffiti", None, "DSNY", 250)
         + _rows("HEAT", "ENTIRE BUILDING", "HPD", 150)
         + _rows("HEAT", "Entire Building", "HPD", 60)
+        + _rows("Retired", "Old Code", "DEP", 400, created="2026-05-01")
     )
     fct = pd.DataFrame(
         rows,
-        columns=["complaint_type", "descriptor", "agency", "resolution_hours", "is_kpi_eligible"],
+        columns=[
+            "complaint_type", "descriptor", "agency", "resolution_hours", "is_kpi_eligible",
+            "created_at",
+        ],
     )
     con.register("fct_df", fct)
     con.execute("create table fct_service_requests as select * from fct_df")
@@ -46,7 +50,7 @@ def warehouse(tmp_path):
         "create table mart_zip_equity as select * from (values ('11229','Sheepshead Bay',1.56,1.54,1.58))"
         " t(modzcta, neighborhood, wait_index, wait_index_ci_low, wait_index_ci_high)"
     )
-    build(con, tmp_path, min_count=200)
+    build(con, tmp_path, min_count=200, active_since="2026-09-01")
     return tmp_path
 
 
@@ -102,3 +106,8 @@ def test_descriptor_case_variants_merge_to_most_common_spelling(warehouse):
     heat = opts[opts.complaint_type == "HEAT"]
     assert list(heat.descriptor) == ["ENTIRE BUILDING"]
     assert heat.n_requests.item() == 210
+
+
+def test_retired_categories_excluded(warehouse):
+    opts = pd.read_parquet(warehouse / "options.parquet")
+    assert "Retired" not in set(opts.complaint_type)
