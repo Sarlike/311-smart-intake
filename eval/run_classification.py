@@ -83,7 +83,7 @@ def run_ranker(name: str, ranker, cases: pd.DataFrame) -> list[dict]:
         ranked = [i for i, _ in ranker.rank(row.text, 15)]
         rows.append({"case_id": row.case_id, "method": name, "pred_id": ranked[0],
                      "top3_ids": ";".join(ranked[:3]), "shortlist_ids": ";".join(ranked),
-                     "no_fit_pred": "", "asked_followup": False, "invented": -1,
+                     "no_fit_pred": "", "status": "ranked", "asked_followup": False, "invented": -1,
                      "invented_details": "", "report_text": "", "provider": ""})
     return rows
 
@@ -111,9 +111,8 @@ def run_llm(name: str, cases: pd.DataFrame, catalog: dict[str, Option], llm: Cac
         if llm.failures > before:
             raise QuotaExhausted(f"stopped at case {row.case_id}")
         pred = result.option.id if result.option else ""
-        if result.status == "fallback":
-            raise QuotaExhausted(f"fallback at case {row.case_id}")
-        top3 = [pred, *[o.id for o in result.alternatives]] if pred else []
+        top3 = [pred, *[o.id for o in result.alternatives]] if pred else [
+            o.id for o in result.alternatives]
         no_fit = result.no_fit_reason or ("emergency" if result.status == "emergency" else "")
         report = result.report.to_text() if result.report else ""
         invented = -1
@@ -126,7 +125,7 @@ def run_llm(name: str, cases: pd.DataFrame, catalog: dict[str, Option], llm: Cac
             invented = len(details)
         rows.append({"case_id": row.case_id, "method": name, "pred_id": pred,
                      "top3_ids": ";".join(top3[:3]), "shortlist_ids": ";".join(ranked),
-                     "no_fit_pred": no_fit, "asked_followup": asked, "invented": invented,
+                     "no_fit_pred": no_fit, "status": result.status, "asked_followup": asked, "invented": invented,
                      "invented_details": "; ".join(details), "report_text": report,
                      "provider": result.provider or ""})
     return rows

@@ -54,3 +54,20 @@ def test_caching_chain_reuses_answers_and_counts_failures(tmp_path):
     with pytest.raises(LLMUnavailable):
         chain.complete_json("s", "other")
     assert chain.failures == 1
+
+
+def test_fallback_is_scored_not_treated_as_quota(tmp_path):
+    from eval.run_classification import run_llm
+
+    cases = pd.DataFrame({"case_id": ["a"], "text": ["pothole here"], "zip": ["11229"],
+                          "address": [""], "resident_knows": [""]})
+
+    class Short:
+        def rank(self, text, k=15):
+            return [(i, 1.0) for i in list(CATALOG)[:k]]
+
+    fake = FakeClient([{"bad": 1}, {"bad": 2}])
+    llm = CachingChain(FallbackChain([fake]), tmp_path, pause=0)
+    rows = run_llm("llm", cases, CATALOG, llm, None, Short())
+    assert rows[0]["pred_id"] == "" and rows[0]["status"] == "fallback"
+    assert rows[0]["top3_ids"] == "o1;o2;o3"

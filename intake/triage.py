@@ -82,13 +82,16 @@ def parse_pick(raw: dict, allowed_ids: set[str]) -> Pick:
 
 def _call(llm: FallbackChain, messages: tuple[str, str], allowed: set[str]) -> Pick | None:
     """One call plus one retry on invalid output; None when the LLM is unavailable/invalid."""
+    system, user = messages
     for _ in range(2):
         try:
-            return parse_pick(llm.complete_json(*messages), allowed)
+            return parse_pick(llm.complete_json(system, user), allowed)
         except LLMUnavailable:
             return None
-        except InvalidLLMOutput:
-            continue
+        except InvalidLLMOutput as exc:
+            system = (f"{messages[0]}\n\nYour previous answer was invalid ({exc}). Follow the "
+                      "rules exactly: option_id must be a shortlist id, or null with a "
+                      "no_fit_reason.")
     return None
 
 

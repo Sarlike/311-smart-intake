@@ -193,3 +193,11 @@ def test_template_report_has_no_invented_fields():
     with_option = template_report(sub(address="Ocean Ave & Avenue U"), CATALOG[ALLOWED[0]])
     assert with_option.where == "Ocean Ave & Avenue U, ZIP 11229 (Brooklyn)"
     assert CATALOG[ALLOWED[0]].complaint_type in with_option.title
+
+
+def test_retry_tells_llm_what_was_wrong():
+    fake, llm = chain(pick(option_id=None, reason=None), pick())
+    assert triage(sub(), CATALOG, SHORT, llm).status == "done"
+    assert "previous answer was invalid" not in fake.calls[0][0]
+    assert "previous answer was invalid" in fake.calls[1][0]
+    assert "no option and no valid reason" in fake.calls[1][0]
