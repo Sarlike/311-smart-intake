@@ -20,6 +20,8 @@ def warehouse(tmp_path):
         + _rows("Water System", "Hydrant Running", "NYPD", 50)
         + _rows("Rare", "Thing", "DOT", 199)
         + _rows("Graffiti", None, "DSNY", 250)
+        + _rows("HEAT", "ENTIRE BUILDING", "HPD", 150)
+        + _rows("HEAT", "Entire Building", "HPD", 60)
     )
     fct = pd.DataFrame(
         rows,
@@ -51,7 +53,7 @@ def warehouse(tmp_path):
 def test_min_count_filter(warehouse):
     opts = pd.read_parquet(warehouse / "options.parquet")
     assert "Rare" not in set(opts.complaint_type)
-    assert len(opts) == 3
+    assert len(opts) == 4
 
 
 def test_null_descriptor_becomes_none_label(warehouse):
@@ -69,7 +71,7 @@ def test_agency_share(warehouse):
 
 def test_ids_ordered_by_volume(warehouse):
     opts = pd.read_parquet(warehouse / "options.parquet")
-    assert list(opts.id) == ["o001", "o002", "o003"]
+    assert list(opts.id) == ["o001", "o002", "o003", "o004"]
     assert list(opts.n_requests) == sorted(opts.n_requests, reverse=True)
 
 
@@ -93,3 +95,10 @@ def test_zip_without_equity_row_has_nan_wait_index(warehouse):
     assert zips.loc["11229", "neighborhood"] == "Sheepshead Bay"
     assert pd.isna(zips.loc["10001", "wait_index"])
     assert zips.loc["10001", "neighborhood"] == "Chelsea"
+
+
+def test_descriptor_case_variants_merge_to_most_common_spelling(warehouse):
+    opts = pd.read_parquet(warehouse / "options.parquet")
+    heat = opts[opts.complaint_type == "HEAT"]
+    assert list(heat.descriptor) == ["ENTIRE BUILDING"]
+    assert heat.n_requests.item() == 210

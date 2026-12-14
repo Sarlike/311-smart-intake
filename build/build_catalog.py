@@ -14,11 +14,23 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from intake.config import DATA, MIN_PAIR_COUNT, WAREHOUSE_PATH
 
 OPTIONS_SQL = """
-with pairs as (
-    select complaint_type, coalesce(descriptor, '(none)') as descriptor, agency,
+with raw as (
+    select complaint_type, coalesce(descriptor, '(none)') as descriptor_raw, agency,
            resolution_hours, is_kpi_eligible
     from fct_service_requests
     where complaint_type is not null
+),
+spellings as (
+    -- Descriptors have case variants ("ENTIRE BUILDING" vs "Entire Building"):
+    -- merge them under the most common spelling.
+    select complaint_type, lower(descriptor_raw) as key, arg_max(descriptor_raw, n) as descriptor
+    from (select complaint_type, descriptor_raw, count(*) as n from raw group by 1, 2)
+    group by 1, 2
+),
+pairs as (
+    select r.complaint_type, s.descriptor, r.agency, r.resolution_hours, r.is_kpi_eligible
+    from raw r
+    join spellings s on s.complaint_type = r.complaint_type and s.key = lower(r.descriptor_raw)
 ),
 counts as (
     select complaint_type, descriptor, count(*) as n_requests
