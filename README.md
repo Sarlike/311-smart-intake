@@ -17,7 +17,8 @@ LLM call picks the best one (or asks one short question), and a LightGBM model t
 NYC 311 has hundreds of complaint categories, and residents have to find the right one in
 a menu written in city language ("Street Condition / Defective Hardware", "PAINT/PLASTER /
 WALL"). A wrong pick sends the request to the wrong queue. This app starts from what the
-resident actually says, in any language and any spelling.
+resident actually says, misspellings included. Other languages work too (checked by hand
+with Spanish; the test set is English only).
 
 It is a demo: it does **not** file anything with 311.
 
@@ -127,13 +128,15 @@ tests/                   108 tests, run in CI without any API keys
 ## Honest limitations
 
 - **The test descriptions were written by an AI (Claude), not by real residents.** They vary
-  in style on purpose (angry, rambling, misspelled, non-native English, Spanish), but they
+  in style on purpose (short and angry, rambling, misspelled, non-native English, several
+  problems at once), but they
   are probably easier to read than real 311 text, so the scores are likely optimistic. The
   set was frozen (sha256 recorded) before any tuning. See [`eval/README.md`](eval/README.md).
 - **The follow-up gain is an upper bound.** The simulated resident who answers the question
   knows the true situation in plain words.
 - **584 categories, not all of 311.** Rare and retired categories (5.2% of past requests)
-  are left out; such problems get "not in this demo's list" and the nearest options.
+  are left out; such problems get "probably a rarer 311 category this app doesn't cover"
+  and the closest matches.
 - **Frozen data.** The warehouse ends on 7 December 2026, and wait estimates reflect past
   performance, not today's backlog.
 - **Historical ranges for 259 categories** ignore ZIP and time of day.
