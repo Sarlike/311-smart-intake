@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.onnx binary
+*.parquet binary
+*.npy binary
+*.jpg binary
+*.png binary
