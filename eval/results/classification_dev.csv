@@ -1,81 +1,617 @@
-case_id,method,pred_id,top3_ids,shortlist_ids,no_fit_pred,asked_followup,invented,invented_details,report_text,provider
-d001,tfidf,o014,o014;o001;o025,o014;o001;o025;o034;o082;o005;o314;o286;o487;o091;o006;o516;o196;o187;o102,,False,-1,,,
-d002,tfidf,o490,o490;o013;o156,o490;o013;o156;o403;o054;o436;o275;o158;o417;o026;o438;o119;o351;o152;o397,,False,-1,,,
-d003,tfidf,o002,o002;o232;o008,o002;o232;o008;o558;o013;o054;o156;o403;o048;o405;o070;o337;o152;o447;o104,,False,-1,,,
-d004,tfidf,o260,o260;o528;o044,o260;o528;o044;o003;o007;o387;o023;o340;o547;o393;o514;o362;o004;o009;o034,,False,-1,,,
-d005,tfidf,o096,o096;o108;o308,o096;o108;o308;o059;o323;o012;o112;o219;o472;o237;o105;o188;o289;o164;o380,,False,-1,,,
-d006,tfidf,o026,o026;o378;o397,o026;o378;o397;o351;o425;o417;o252;o564;o503;o562;o466;o560;o373;o571;o504,,False,-1,,,
-d007,tfidf,o003,o003;o330;o218,o003;o330;o218;o452;o157;o399;o195;o044;o106;o023;o107;o578;o513;o132;o288,,False,-1,,,
-d008,tfidf,o390,o390;o011;o053,o390;o011;o053;o270;o032;o142;o149;o232;o008;o025;o045;o083;o437;o101;o031,,False,-1,,,
-d009,tfidf,o218,o218;o157;o195,o218;o157;o195;o330;o452;o399;o003;o189;o560;o249;o337;o461;o448;o463;o255,,False,-1,,,
-d010,tfidf,o050,o050;o084;o269,o050;o084;o269;o106;o197;o139;o080;o088;o321;o331;o153;o221;o065;o283;o135,,False,-1,,,
-d011,tfidf,o063,o063;o311;o074,o063;o311;o074;o288;o450;o559;o459;o132;o578;o009;o035;o553;o469;o190;o341,,False,-1,,,
-d012,tfidf,o043,o043;o396;o495,o043;o396;o495;o316;o229;o414;o536;o479;o478;o507;o205;o243;o423;o568;o419,,False,-1,,,
-d013,tfidf,o027,o027;o189;o042,o027;o189;o042;o089;o174;o037;o024;o337;o134;o372;o248;o448;o463;o249;o422,,False,-1,,,
-d014,tfidf,o021,o021;o026;o279,o021;o026;o279;o373;o397;o417;o578;o378;o132;o351;o506;o103;o275;o361;o564,,False,-1,,,
-d015,tfidf,o023,o023;o044;o106,o023;o044;o106;o107;o120;o327;o003;o454;o088;o021;o038;o513;o269;o275;o387,,False,-1,,,
-d016,tfidf,o198,o198;o030;o223,o198;o030;o223;o272;o148;o141;o363;o194;o371;o146;o126;o489;o457;o147;o203,,False,-1,,,
-d017,tfidf,o341,o341;o459;o009,o341;o459;o009;o132;o063;o020;o570;o005;o074;o016;o308;o311;o242;o117;o526,,False,-1,,,
-d018,tfidf,o019,o019;o427;o482,o019;o427;o482;o121;o517;o153;o069;o418;o049;o398;o237;o391;o548;o393;o522,,False,-1,,,
-d019,tfidf,o136,o136;o115;o166,o136;o115;o166;o096;o161;o108;o036;o265;o059;o068;o112;o270;o160;o323;o436,,False,-1,,,
-d020,tfidf,o010,o010;o092;o393,o010;o092;o393;o514;o547;o340;o277;o046;o528;o466;o147;o152;o318;o362;o034,,False,-1,,,
-d021,tfidf,o122,o122;o146;o036,o122;o146;o036;o462;o157;o105;o265;o039;o194;o337;o066;o195;o237;o270;o150,,False,-1,,,
-d022,tfidf,o107,o107;o098;o132,o107;o098;o132;o327;o208;o439;o070;o450;o524;o511;o167;o254;o298;o247;o437,,False,-1,,,
-d023,tfidf,o185,o185;o056;o071,o185;o056;o071;o367;o116;o030;o207;o489;o240;o242;o191;o446;o070;o140;o558,,False,-1,,,
-d024,tfidf,o123,o123;o374;o196,o123;o374;o196;o457;o235;o009;o154;o132;o146;o346;o047;o368;o102;o486;o016,,False,-1,,,
-d025,tfidf,o151,o151;o429;o496,o151;o429;o496;o213;o373;o111;o103;o361;o399;o470;o408;o466;o215;o026;o397,,False,-1,,,
-d026,tfidf,o372,o372;o164;o352,o372;o164;o352;o227;o447;o567;o210;o499;o405;o098;o173;o244;o233;o498;o047,,False,-1,,,
-d027,tfidf,o038,o038;o513;o244,o038;o513;o244;o402;o041;o434;o120;o534;o475;o551;o106;o023;o107;o306;o034,,False,-1,,,
-d028,tfidf,o035,o035;o087;o234,o035;o087;o234;o351;o074;o063;o311;o578;o009;o459;o559;o132;o308;o020;o226,,False,-1,,,
-d029,tfidf,o363,o363;o118;o338,o363;o118;o338;o480;o257;o224;o299;o320;o291;o230;o303;o139;o352;o290;o125,,False,-1,,,
-d030,tfidf,o564,o564;o164;o484,o564;o164;o484;o233;o107;o227;o463;o249;o189;o454;o352;o422;o337;o218;o157,,False,-1,,,
-d031,tfidf,o207,o207;o043;o024,o207;o043;o024;o494;o389;o169;o325;o321;o089;o326;o084;o171;o027;o496;o139,,False,-1,,,
-d032,tfidf,o578,o578;o076;o132,o578;o076;o132;o033;o288;o190;o553;o450;o275;o183;o096;o469;o041;o336;o521,,False,-1,,,
-d033,tfidf,o325,o325;o494;o026,o325;o494;o026;o038;o252;o321;o137;o389;o497;o017;o184;o269;o373;o466;o083,,False,-1,,,
-d034,tfidf,o142,o142;o581;o510,o142;o581;o510;o518;o051;o192;o178;o334;o090;o477;o505;o557;o421;o221;o293,,False,-1,,,
-d035,tfidf,o008,o008;o002;o558,o008;o002;o558;o031;o337;o189;o448;o463;o249;o415;o174;o037;o042;o553;o474,,False,-1,,,
-d036,tfidf,o535,o535;o497;o050,o535;o497;o050;o401;o542;o536;o449;o410;o414;o084;o106;o139;o088;o197;o080,,False,-1,,,
-d037,tfidf,o077,o077;o053;o467,o077;o053;o467;o372;o498;o210;o150;o244;o471;o138;o568;o525;o433;o407;o437,,False,-1,,,
-d038,tfidf,o569,o569;o552;o216,o569;o552;o216;o577;o347;o339;o508;o561;o454;o004;o120;o146;o346;o220;o110,,False,-1,,,
-d039,tfidf,o337,o337;o448;o463,o337;o448;o463;o249;o174;o189;o008;o415;o553;o422;o282;o498;o031;o157;o218,,False,-1,,,
-d040,tfidf,o165,o165;o044;o151,o165;o044;o151;o488;o368;o547;o340;o514;o393;o362;o528;o277;o034;o052;o058,,False,-1,,,
-d001,embedding,o025,o025;o001;o091,o025;o001;o091;o006;o014;o286;o034;o314;o005;o187;o102;o487;o217;o082;o516,,False,-1,,,
-d002,embedding,o013,o013;o156;o054,o013;o156;o054;o403;o121;o490;o093;o125;o078;o288;o164;o120;o237;o275;o311,,False,-1,,,
-d003,embedding,o232,o232;o002;o008,o232;o002;o008;o337;o072;o473;o104;o519;o083;o255;o077;o128;o558;o124;o101,,False,-1,,,
-d004,embedding,o007,o007;o003;o260,o007;o003;o260;o004;o044;o009;o528;o137;o017;o256;o110;o023;o015;o387;o038,,False,-1,,,
-d005,embedding,o481,o481;o237;o175,o481;o237;o175;o059;o265;o450;o188;o288;o096;o108;o012;o068;o247;o141;o022,,False,-1,,,
-d006,embedding,o504,o504;o564;o378,o504;o564;o378;o397;o373;o252;o026;o425;o351;o503;o345;o466;o562;o329;o269,,False,-1,,,
-d007,embedding,o003,o003;o218;o157,o003;o218;o157;o399;o195;o452;o015;o330;o007;o183;o044;o107;o553;o106;o513,,False,-1,,,
-d008,embedding,o011,o011;o122;o019,o011;o122;o019;o437;o083;o072;o101;o411;o025;o006;o188;o124;o100;o095;o061,,False,-1,,,
-d009,embedding,o218,o218;o157;o195,o218;o157;o195;o003;o452;o164;o189;o249;o553;o330;o513;o227;o399;o352;o183,,False,-1,,,
-d010,embedding,o106,o106;o269;o050,o106;o269;o050;o221;o331;o153;o197;o080;o164;o084;o088;o199;o139;o266;o496,,False,-1,,,
-d011,embedding,o265,o265;o022;o544,o265;o022;o544;o481;o188;o175;o108;o450;o183;o288;o035;o469;o141;o491;o380,,False,-1,,,
-d012,embedding,o229,o229;o469;o259,o229;o469;o259;o043;o183;o316;o414;o396;o248;o024;o325;o495;o536;o347;o380,,False,-1,,,
-d013,embedding,o027,o027;o089;o267,o027;o089;o267;o042;o037;o448;o249;o019;o218;o024;o233;o189;o124;o174;o405,,False,-1,,,
-d014,embedding,o279,o279;o506;o329,o279;o506;o329;o373;o103;o253;o278;o361;o111;o408;o331;o497;o026;o302;o184,,False,-1,,,
-d015,embedding,o023,o023;o044;o015,o023;o044;o015;o183;o009;o193;o003;o120;o107;o007;o190;o021;o038;o106;o513,,False,-1,,,
-d016,embedding,o025,o025;o006;o198,o025;o006;o198;o091;o528;o437;o098;o102;o030;o307;o066;o085;o001;o210;o014,,False,-1,,,
-d017,embedding,o341,o341;o308;o242,o341;o308;o242;o063;o559;o311;o132;o459;o521;o450;o190;o570;o578;o009;o469,,False,-1,,,
-d018,embedding,o019,o019;o427;o482,o019;o427;o482;o049;o517;o572;o174;o474;o372;o124;o556;o011;o164;o114;o437,,False,-1,,,
-d019,embedding,o136,o136;o166;o115,o136;o166;o115;o161;o059;o323;o112;o068;o188;o481;o436;o265;o160;o175;o158,,False,-1,,,
-d020,embedding,o010,o010;o018;o318,o010;o018;o318;o393;o152;o528;o242;o248;o359;o192;o258;o119;o046;o344;o093,,False,-1,,,
-d021,embedding,o094,o094;o150;o122,o094;o150;o122;o230;o039;o288;o011;o175;o188;o450;o096;o202;o105;o481;o327,,False,-1,,,
-d022,embedding,o149,o149;o148;o473,o149;o148;o473;o168;o098;o070;o537;o304;o095;o298;o524;o131;o254;o281;o483,,False,-1,,,
-d023,embedding,o056,o056;o071;o185,o056;o071;o185;o529;o030;o489;o240;o473;o272;o116;o256;o126;o028;o207;o147,,False,-1,,,
-d024,embedding,o123,o123;o346;o196,o123;o346;o196;o343;o235;o047;o446;o486;o236;o229;o488;o374;o353;o154;o226,,False,-1,,,
-d025,embedding,o309,o309;o373;o329,o309;o373;o329;o279;o378;o111;o287;o026;o466;o252;o506;o397;o213;o470;o504,,False,-1,,,
-d026,embedding,o372,o372;o164;o210,o372;o164;o210;o352;o227;o498;o567;o124;o173;o499;o189;o467;o218;o249;o403,,False,-1,,,
-d027,embedding,o513,o513;o190;o038,o513;o190;o038;o183;o454;o120;o551;o041;o578;o336;o469;o487;o512;o259;o015,,False,-1,,,
-d028,embedding,o035,o035;o087;o234,o035;o087;o234;o553;o311;o132;o459;o341;o063;o164;o009;o074;o088;o521;o016,,False,-1,,,
-d029,embedding,o480,o480;o303;o363,o480;o303;o363;o257;o291;o224;o320;o118;o230;o299;o087;o289;o352;o050;o013,,False,-1,,,
-d030,embedding,o164,o164;o227;o352,o164;o227;o352;o249;o553;o499;o107;o189;o132;o003;o015;o106;o035;o564;o087,,False,-1,,,
-d031,embedding,o024,o024;o248;o043,o024;o248;o043;o109;o027;o347;o416;o272;o521;o414;o169;o396;o183;o229;o582,,False,-1,,,
-d032,embedding,o190,o190;o132;o009,o190;o132;o009;o183;o578;o016;o553;o469;o414;o410;o536;o521;o259;o288;o106,,False,-1,,,
-d033,embedding,o325,o325;o309;o494,o325;o309;o494;o562;o026;o321;o252;o329;o504;o279;o373;o361;o506;o269;o497,,False,-1,,,
-d034,embedding,o192,o192;o510;o518,o192;o510;o518;o531;o090;o144;o142;o477;o293;o334;o051;o178;o359;o557;o584,,False,-1,,,
-d035,embedding,o008,o008;o002;o337,o008;o002;o337;o232;o072;o077;o083;o031;o124;o101;o367;o464;o049;o558;o519,,False,-1,,,
-d036,embedding,o050,o050;o106;o269,o050;o106;o269;o221;o331;o197;o535;o349;o410;o414;o153;o084;o088;o536;o080,,False,-1,,,
-d037,embedding,o077,o077;o138;o467,o077;o138;o467;o053;o386;o441;o210;o372;o244;o568;o437;o444;o525;o002;o008,,False,-1,,,
-d038,embedding,o569,o569;o259;o235,o569;o259;o235;o279;o300;o329;o136;o014;o115;o571;o287;o568;o271;o282;o361,,False,-1,,,
-d039,embedding,o256,o256;o317;o282,o256;o317;o282;o448;o337;o031;o416;o189;o463;o571;o072;o249;o415;o227;o174,,False,-1,,,
-d040,embedding,o501,o501;o393;o344,o501;o393;o344;o528;o155;o506;o279;o242;o318;o578;o119;o273;o152;o458;o169,,False,-1,,,
+case_id,method,pred_id,top3_ids,shortlist_ids,no_fit_pred,status,asked_followup,invented,invented_details,report_text,provider
+d001,tfidf,o014,o014;o001;o025,o014;o001;o025;o034;o082;o005;o314;o286;o487;o091;o006;o516;o196;o187;o102,,ranked,False,-1,,,
+d002,tfidf,o490,o490;o013;o156,o490;o013;o156;o403;o054;o436;o275;o158;o417;o026;o438;o119;o351;o152;o397,,ranked,False,-1,,,
+d003,tfidf,o002,o002;o232;o008,o002;o232;o008;o558;o013;o054;o156;o403;o048;o405;o070;o337;o152;o447;o104,,ranked,False,-1,,,
+d004,tfidf,o260,o260;o528;o044,o260;o528;o044;o003;o007;o387;o023;o340;o547;o393;o514;o362;o004;o009;o034,,ranked,False,-1,,,
+d005,tfidf,o096,o096;o108;o308,o096;o108;o308;o059;o323;o012;o112;o219;o472;o237;o105;o188;o289;o164;o380,,ranked,False,-1,,,
+d006,tfidf,o026,o026;o378;o397,o026;o378;o397;o351;o425;o417;o252;o564;o503;o562;o466;o560;o373;o571;o504,,ranked,False,-1,,,
+d007,tfidf,o003,o003;o330;o218,o003;o330;o218;o452;o157;o399;o195;o044;o106;o023;o107;o578;o513;o132;o288,,ranked,False,-1,,,
+d008,tfidf,o390,o390;o011;o053,o390;o011;o053;o270;o032;o142;o149;o232;o008;o025;o045;o083;o437;o101;o031,,ranked,False,-1,,,
+d009,tfidf,o218,o218;o157;o195,o218;o157;o195;o330;o452;o399;o003;o189;o560;o249;o337;o461;o448;o463;o255,,ranked,False,-1,,,
+d010,tfidf,o050,o050;o084;o269,o050;o084;o269;o106;o197;o139;o080;o088;o321;o331;o153;o221;o065;o283;o135,,ranked,False,-1,,,
+d011,tfidf,o063,o063;o311;o074,o063;o311;o074;o288;o450;o559;o459;o132;o578;o009;o035;o553;o469;o190;o341,,ranked,False,-1,,,
+d012,tfidf,o043,o043;o396;o495,o043;o396;o495;o316;o229;o414;o536;o479;o478;o507;o205;o243;o423;o568;o419,,ranked,False,-1,,,
+d013,tfidf,o027,o027;o189;o042,o027;o189;o042;o089;o174;o037;o024;o337;o134;o372;o248;o448;o463;o249;o422,,ranked,False,-1,,,
+d014,tfidf,o021,o021;o026;o279,o021;o026;o279;o373;o397;o417;o578;o378;o132;o351;o506;o103;o275;o361;o564,,ranked,False,-1,,,
+d015,tfidf,o023,o023;o044;o106,o023;o044;o106;o107;o120;o327;o003;o454;o088;o021;o038;o513;o269;o275;o387,,ranked,False,-1,,,
+d016,tfidf,o198,o198;o030;o223,o198;o030;o223;o272;o148;o141;o363;o194;o371;o146;o126;o489;o457;o147;o203,,ranked,False,-1,,,
+d017,tfidf,o341,o341;o459;o009,o341;o459;o009;o132;o063;o020;o570;o005;o074;o016;o308;o311;o242;o117;o526,,ranked,False,-1,,,
+d018,tfidf,o019,o019;o427;o482,o019;o427;o482;o121;o517;o153;o069;o418;o049;o398;o237;o391;o548;o393;o522,,ranked,False,-1,,,
+d019,tfidf,o136,o136;o115;o166,o136;o115;o166;o096;o161;o108;o036;o265;o059;o068;o112;o270;o160;o323;o436,,ranked,False,-1,,,
+d020,tfidf,o010,o010;o092;o393,o010;o092;o393;o514;o547;o340;o277;o046;o528;o466;o147;o152;o318;o362;o034,,ranked,False,-1,,,
+d021,tfidf,o122,o122;o146;o036,o122;o146;o036;o462;o157;o105;o265;o039;o194;o337;o066;o195;o237;o270;o150,,ranked,False,-1,,,
+d022,tfidf,o107,o107;o098;o132,o107;o098;o132;o327;o208;o439;o070;o450;o524;o511;o167;o254;o298;o247;o437,,ranked,False,-1,,,
+d023,tfidf,o185,o185;o056;o071,o185;o056;o071;o367;o116;o030;o207;o489;o240;o242;o191;o446;o070;o140;o558,,ranked,False,-1,,,
+d024,tfidf,o123,o123;o374;o196,o123;o374;o196;o457;o235;o009;o154;o132;o146;o346;o047;o368;o102;o486;o016,,ranked,False,-1,,,
+d025,tfidf,o151,o151;o429;o496,o151;o429;o496;o213;o373;o111;o103;o361;o399;o470;o408;o466;o215;o026;o397,,ranked,False,-1,,,
+d026,tfidf,o372,o372;o164;o352,o372;o164;o352;o227;o447;o567;o210;o499;o405;o098;o173;o244;o233;o498;o047,,ranked,False,-1,,,
+d027,tfidf,o038,o038;o513;o244,o038;o513;o244;o402;o041;o434;o120;o534;o475;o551;o106;o023;o107;o306;o034,,ranked,False,-1,,,
+d028,tfidf,o035,o035;o087;o234,o035;o087;o234;o351;o074;o063;o311;o578;o009;o459;o559;o132;o308;o020;o226,,ranked,False,-1,,,
+d029,tfidf,o363,o363;o118;o338,o363;o118;o338;o480;o257;o224;o299;o320;o291;o230;o303;o139;o352;o290;o125,,ranked,False,-1,,,
+d030,tfidf,o564,o564;o164;o484,o564;o164;o484;o233;o107;o227;o463;o249;o189;o454;o352;o422;o337;o218;o157,,ranked,False,-1,,,
+d031,tfidf,o207,o207;o043;o024,o207;o043;o024;o494;o389;o169;o325;o321;o089;o326;o084;o171;o027;o496;o139,,ranked,False,-1,,,
+d032,tfidf,o578,o578;o076;o132,o578;o076;o132;o033;o288;o190;o553;o450;o275;o183;o096;o469;o041;o336;o521,,ranked,False,-1,,,
+d033,tfidf,o325,o325;o494;o026,o325;o494;o026;o038;o252;o321;o137;o389;o497;o017;o184;o269;o373;o466;o083,,ranked,False,-1,,,
+d034,tfidf,o142,o142;o581;o510,o142;o581;o510;o518;o051;o192;o178;o334;o090;o477;o505;o557;o421;o221;o293,,ranked,False,-1,,,
+d035,tfidf,o008,o008;o002;o558,o008;o002;o558;o031;o337;o189;o448;o463;o249;o415;o174;o037;o042;o553;o474,,ranked,False,-1,,,
+d036,tfidf,o535,o535;o497;o050,o535;o497;o050;o401;o542;o536;o449;o410;o414;o084;o106;o139;o088;o197;o080,,ranked,False,-1,,,
+d037,tfidf,o077,o077;o053;o467,o077;o053;o467;o372;o498;o210;o150;o244;o471;o138;o568;o525;o433;o407;o437,,ranked,False,-1,,,
+d038,tfidf,o569,o569;o552;o216,o569;o552;o216;o577;o347;o339;o508;o561;o454;o004;o120;o146;o346;o220;o110,,ranked,False,-1,,,
+d039,tfidf,o337,o337;o448;o463,o337;o448;o463;o249;o174;o189;o008;o415;o553;o422;o282;o498;o031;o157;o218,,ranked,False,-1,,,
+d040,tfidf,o165,o165;o044;o151,o165;o044;o151;o488;o368;o547;o340;o514;o393;o362;o528;o277;o034;o052;o058,,ranked,False,-1,,,
+d001,embedding,o025,o025;o001;o091,o025;o001;o091;o006;o014;o286;o034;o314;o005;o187;o102;o487;o217;o082;o516,,ranked,False,-1,,,
+d002,embedding,o013,o013;o156;o054,o013;o156;o054;o403;o121;o490;o093;o125;o078;o288;o164;o120;o237;o275;o311,,ranked,False,-1,,,
+d003,embedding,o232,o232;o002;o008,o232;o002;o008;o337;o072;o473;o104;o519;o083;o255;o077;o128;o558;o124;o101,,ranked,False,-1,,,
+d004,embedding,o007,o007;o003;o260,o007;o003;o260;o004;o044;o009;o528;o137;o017;o256;o110;o023;o015;o387;o038,,ranked,False,-1,,,
+d005,embedding,o481,o481;o237;o175,o481;o237;o175;o059;o265;o450;o188;o288;o096;o108;o012;o068;o247;o141;o022,,ranked,False,-1,,,
+d006,embedding,o504,o504;o564;o378,o504;o564;o378;o397;o373;o252;o026;o425;o351;o503;o345;o466;o562;o329;o269,,ranked,False,-1,,,
+d007,embedding,o003,o003;o218;o157,o003;o218;o157;o399;o195;o452;o015;o330;o007;o183;o044;o107;o553;o106;o513,,ranked,False,-1,,,
+d008,embedding,o011,o011;o122;o019,o011;o122;o019;o437;o083;o072;o101;o411;o025;o006;o188;o124;o100;o095;o061,,ranked,False,-1,,,
+d009,embedding,o218,o218;o157;o195,o218;o157;o195;o003;o452;o164;o189;o249;o553;o330;o513;o227;o399;o352;o183,,ranked,False,-1,,,
+d010,embedding,o106,o106;o269;o050,o106;o269;o050;o221;o331;o153;o197;o080;o164;o084;o088;o199;o139;o266;o496,,ranked,False,-1,,,
+d011,embedding,o265,o265;o022;o544,o265;o022;o544;o481;o188;o175;o108;o450;o183;o288;o035;o469;o141;o491;o380,,ranked,False,-1,,,
+d012,embedding,o229,o229;o469;o259,o229;o469;o259;o043;o183;o316;o414;o396;o248;o024;o325;o495;o536;o347;o380,,ranked,False,-1,,,
+d013,embedding,o027,o027;o089;o267,o027;o089;o267;o042;o037;o448;o249;o019;o218;o024;o233;o189;o124;o174;o405,,ranked,False,-1,,,
+d014,embedding,o279,o279;o506;o329,o279;o506;o329;o373;o103;o253;o278;o361;o111;o408;o331;o497;o026;o302;o184,,ranked,False,-1,,,
+d015,embedding,o023,o023;o044;o015,o023;o044;o015;o183;o009;o193;o003;o120;o107;o007;o190;o021;o038;o106;o513,,ranked,False,-1,,,
+d016,embedding,o025,o025;o006;o198,o025;o006;o198;o091;o528;o437;o098;o102;o030;o307;o066;o085;o001;o210;o014,,ranked,False,-1,,,
+d017,embedding,o341,o341;o308;o242,o341;o308;o242;o063;o559;o311;o132;o459;o521;o450;o190;o570;o578;o009;o469,,ranked,False,-1,,,
+d018,embedding,o019,o019;o427;o482,o019;o427;o482;o049;o517;o572;o174;o474;o372;o124;o556;o011;o164;o114;o437,,ranked,False,-1,,,
+d019,embedding,o136,o136;o166;o115,o136;o166;o115;o161;o059;o323;o112;o068;o188;o481;o436;o265;o160;o175;o158,,ranked,False,-1,,,
+d020,embedding,o010,o010;o018;o318,o010;o018;o318;o393;o152;o528;o242;o248;o359;o192;o258;o119;o046;o344;o093,,ranked,False,-1,,,
+d021,embedding,o094,o094;o150;o122,o094;o150;o122;o230;o039;o288;o011;o175;o188;o450;o096;o202;o105;o481;o327,,ranked,False,-1,,,
+d022,embedding,o149,o149;o148;o473,o149;o148;o473;o168;o098;o070;o537;o304;o095;o298;o524;o131;o254;o281;o483,,ranked,False,-1,,,
+d023,embedding,o056,o056;o071;o185,o056;o071;o185;o529;o030;o489;o240;o473;o272;o116;o256;o126;o028;o207;o147,,ranked,False,-1,,,
+d024,embedding,o123,o123;o346;o196,o123;o346;o196;o343;o235;o047;o446;o486;o236;o229;o488;o374;o353;o154;o226,,ranked,False,-1,,,
+d025,embedding,o309,o309;o373;o329,o309;o373;o329;o279;o378;o111;o287;o026;o466;o252;o506;o397;o213;o470;o504,,ranked,False,-1,,,
+d026,embedding,o372,o372;o164;o210,o372;o164;o210;o352;o227;o498;o567;o124;o173;o499;o189;o467;o218;o249;o403,,ranked,False,-1,,,
+d027,embedding,o513,o513;o190;o038,o513;o190;o038;o183;o454;o120;o551;o041;o578;o336;o469;o487;o512;o259;o015,,ranked,False,-1,,,
+d028,embedding,o035,o035;o087;o234,o035;o087;o234;o553;o311;o132;o459;o341;o063;o164;o009;o074;o088;o521;o016,,ranked,False,-1,,,
+d029,embedding,o480,o480;o303;o363,o480;o303;o363;o257;o291;o224;o320;o118;o230;o299;o087;o289;o352;o050;o013,,ranked,False,-1,,,
+d030,embedding,o164,o164;o227;o352,o164;o227;o352;o249;o553;o499;o107;o189;o132;o003;o015;o106;o035;o564;o087,,ranked,False,-1,,,
+d031,embedding,o024,o024;o248;o043,o024;o248;o043;o109;o027;o347;o416;o272;o521;o414;o169;o396;o183;o229;o582,,ranked,False,-1,,,
+d032,embedding,o190,o190;o132;o009,o190;o132;o009;o183;o578;o016;o553;o469;o414;o410;o536;o521;o259;o288;o106,,ranked,False,-1,,,
+d033,embedding,o325,o325;o309;o494,o325;o309;o494;o562;o026;o321;o252;o329;o504;o279;o373;o361;o506;o269;o497,,ranked,False,-1,,,
+d034,embedding,o192,o192;o510;o518,o192;o510;o518;o531;o090;o144;o142;o477;o293;o334;o051;o178;o359;o557;o584,,ranked,False,-1,,,
+d035,embedding,o008,o008;o002;o337,o008;o002;o337;o232;o072;o077;o083;o031;o124;o101;o367;o464;o049;o558;o519,,ranked,False,-1,,,
+d036,embedding,o050,o050;o106;o269,o050;o106;o269;o221;o331;o197;o535;o349;o410;o414;o153;o084;o088;o536;o080,,ranked,False,-1,,,
+d037,embedding,o077,o077;o138;o467,o077;o138;o467;o053;o386;o441;o210;o372;o244;o568;o437;o444;o525;o002;o008,,ranked,False,-1,,,
+d038,embedding,o569,o569;o259;o235,o569;o259;o235;o279;o300;o329;o136;o014;o115;o571;o287;o568;o271;o282;o361,,ranked,False,-1,,,
+d039,embedding,o256,o256;o317;o282,o256;o317;o282;o448;o337;o031;o416;o189;o463;o571;o072;o249;o415;o227;o174,,ranked,False,-1,,,
+d040,embedding,o501,o501;o393;o344,o501;o393;o344;o528;o155;o506;o279;o242;o318;o578;o119;o273;o152;o458;o169,,ranked,False,-1,,,
+d001,llm,o001,o001;o025;o091,o025;o001;o091;o006;o014;o286;o034;o314;o005;o187;o102;o487;o217;o082;o516,,done,False,1,3:00 AM,"Noise - Residential / Loud Music/Party
+
+What: Neighbor playing loud music
+Where: not provided, Zip: 11229
+When: 2026-12-14 at 3:00 AM
+
+Details: Resident reports loud music coming from a neighbor's residence at 3:00 AM, preventing sleep.",gemini
+d002,llm,o013,o013;o156;o490,o013;o156;o054;o403;o121;o490;o093;o125;o078;o288;o164;o120;o237;o275;o311,,done,True,0,,"Pothole in street
+
+What: A pothole approximately one foot wide in the middle of the street.
+Where: Zip code 10466; specific address not provided.
+When: 2026-12-14
+
+Details: The resident reports a pothole in the middle of the street measuring about a foot wide.",gemini
+d003,llm,o002,o002;o558;o128,o232;o002;o008;o337;o072;o473;o104;o519;o083;o255;o077;o128;o558;o124;o101,,done,False,0,,"No heat in entire building
+
+What: The resident reports that there is no heat in the entire building.
+Where: Zip code 11226; specific address not provided.
+When: Since yesterday, reported on 2026-12-14.
+
+Details: The resident states the entire building has been without heat since yesterday.",gemini
+d004,llm,o007,o007;o015,o007;o003;o260;o004;o044;o009;o528;o137;o017;o256;o110;o023;o015;o387;o038,,done,False,0,,"Blocked Driveway
+
+What: A vehicle is parked in front of a private garage, preventing the resident from exiting.
+Where: not provided, 11368
+When: 2026-12-14
+
+Details: The resident reports that a car is blocking their garage access.",gemini
+d005,llm,o096,o096;o012;o022,o481;o237;o175;o059;o265;o450;o188;o288;o096;o108;o012;o068;o247;o141;o022,,done,True,0,,"Trash bags piled on corner
+
+What: Bags of trash have been piled on the corner for several days.
+Where: Zip code 10003 (exact address not provided)
+When: Reported on 2026-12-14
+
+Details: Resident reports trash bags have been sitting on the corner for days.",gemini
+d006,llm,o378,o378;o466;o026,o504;o564;o378;o397;o373;o252;o026;o425;o351;o503;o345;o466;o562;o329;o269,,done,False,0,,"Street Light Cycling
+
+What: A street light is flickering on and off throughout the night.
+Where: Corner location, zip code 11234
+When: Reported as occurring for one week as of 2026-12-14
+
+Details: The resident reports the street light is cycling on and off like a disco. No specific address provided.",gemini
+d007,llm,o003,o003,o003;o218;o157;o399;o195;o452;o015;o330;o007;o183;o044;o107;o553;o106;o513,,done,False,0,,"Illegal Parking / Blocked Hydrant
+
+What: A vehicle is parked in front of a fire hydrant.
+Where: Zip code 10025, exact address not provided.
+When: 2026-12-14
+
+Details: The resident reports a car is blocking the fire hydrant on their block.",gemini
+d008,llm,o011,o011,o011;o122;o019;o437;o083;o072;o101;o411;o025;o006;o188;o124;o100;o095;o061,,done,False,0,,"Pest infestation in apartment
+
+What: The resident reports a roach infestation in their apartment and states that the landlord has not taken action.
+Where: Zip code 11211, address not provided.
+When: Reported on 2026-12-14.
+
+Details: The resident indicates that roaches are present throughout the apartment.",gemini
+d009,llm,o195,o195;o157;o218,o218;o157;o195;o003;o452;o164;o189;o249;o553;o330;o513;o227;o399;o352;o183,,done,False,0,,"Fire Hydrant Running Full
+
+What: A fire hydrant is open and spraying water across the street.
+Where: Zip code 10314, address not provided.
+When: 2026-12-14
+
+Details: The resident reports that a fire hydrant is open and spraying water across the street.",gemini
+d010,llm,o050,o050;o088;o106,o106;o269;o050;o221;o331;o153;o197;o080;o164;o084;o088;o199;o139;o266;o496,,done,False,0,,"Fallen tree branch on street
+
+What: A large tree branch has fallen onto the street following windy conditions.
+Where: Zip code 10456; specific address not provided.
+When: 2026-12-14
+
+Details: The resident reported that a large tree branch is on the street after the wind. No photo provided.",gemini
+d011,llm,o022,o022;o544,o265;o022;o544;o481;o188;o175;o108;o450;o183;o288;o035;o469;o141;o491;o380,,done,True,0,,"Illegal Dumping Report
+
+What: A refrigerator and tires have been dumped on the sidewalk.
+Where: Zip code 11207; specific address not provided.
+When: 2026-12-14
+
+Details: The resident reported that a refrigerator and tires were dumped on the sidewalk. Photo check: not provided.",gemini
+d012,llm,o043,o043;o316;o495,o229;o469;o259;o043;o183;o316;o414;o396;o248;o024;o325;o495;o536;o347;o380,,done,True,0,,"Graffiti on store property
+
+What: Graffiti reported on the side of a store.
+Where: Zip code 11104; specific address not provided.
+When: 2026-12-14
+
+Details: The resident reports graffiti on the side of their store. No photo provided.",gemini
+d013,llm,o089,o089;o027;o042,o027;o089;o267;o042;o037;o448;o249;o019;o218;o024;o233;o189;o124;o174;o405,,done,True,0,,"Water leak and ceiling damage
+
+What: Water is dripping from the ceiling and paint is peeling off.
+Where: Address not provided, Zip code 10462
+When: 2026-12-14
+
+Details: Resident reports water dripping from the ceiling and paint coming off. No photo provided.",gemini
+d014,llm,o103,o103;o279;o278,o279;o506;o329;o373;o103;o253;o278;o361;o111;o408;o331;o497;o026;o302;o184,,done,False,0,,"Pedestrian walk signal not working
+
+What: The walk sign at the crosswalk does not light up.
+Where: not provided (Zip: 11201)
+When: 2026-12-14
+
+Details: The resident reports that the pedestrian walk signal at the crosswalk is not illuminating.",gemini
+d015,llm,o023,o023;o513,o023;o044;o015;o183;o009;o193;o003;o120;o107;o007;o190;o021;o038;o106;o513,,done,True,0,,"Illegal Parking / Double Parked Blocking Traffic
+
+What: Trucks are double parked and blocking the entire street.
+Where: Zip code 10001, address not provided.
+When: 2026-12-14
+
+Details: The resident reports that trucks are double parked and blocking the flow of traffic on the street.",gemini
+d016,llm,o198,o198,o025;o006;o198;o091;o528;o437;o098;o102;o030;o307;o066;o085;o001;o210;o014,,done,False,0,,"Noise - Dog
+
+What: A dog has been barking for hours in the apartment next door.
+Where: not provided, 11215
+When: 2026-12-14
+
+Details: The resident reports that a dog in the neighboring apartment has been barking for several hours.",gemini
+d017,llm,o063,o063;o311;o341,o341;o308;o242;o063;o559;o311;o132;o459;o521;o450;o190;o570;o578;o009;o469,,done,False,0,,"Broken Sidewalk
+
+What: The resident reports that the sidewalk is broken and presents a tripping hazard.
+Where: not provided, 11373
+When: 2026-12-14
+
+Details: The resident states the sidewalk is broken and dangerous for pedestrians.",gemini
+d018,llm,o019,o019,o019;o427;o482;o049;o517;o572;o174;o474;o372;o124;o556;o011;o164;o114;o437,,done,False,0,,"Unsanitary Condition / Mold
+
+What: Resident reports mold growing in the bathroom.
+Where: Zip code 10031; specific address not provided.
+When: 2026-12-14
+
+Details: Resident states that mold in the bathroom keeps growing.",gemini
+d019,llm,,o136;o166;o115,o136;o166;o115;o161;o059;o323;o112;o068;o188;o481;o436;o265;o160;o175;o158,,fallback,False,1,311,"311 report at ZIP 11432 (Nyc)
+
+What: not provided
+Where: ZIP 11432 (Nyc); exact address not provided
+When: Reported on 14 December 2026; when it started: not provided
+
+Details: Recycling pickup was missed on our street.",
+d020,llm,o018,o018,o010;o018;o318;o393;o152;o528;o242;o248;o359;o192;o258;o119;o046;o344;o093,,done,False,0,,"Abandoned Derelict Vehicle
+
+What: An old vehicle with no license plates and smashed windows has been parked on the street for months.
+Where: not provided, 10466
+When: 2026-12-14
+
+Details: The resident reports the vehicle appears to be derelict due to the lack of plates and significant damage to the windows.",gemini
+d021,llm,o094,o094;o039;o150,o094;o150;o122;o230;o039;o288;o011;o175;o188;o450;o096;o202;o105;o481;o327,,done,False,0,,"Rodent activity reported in garbage area
+
+What: Resident reports rats running around the garbage area of their block.
+Where: Zip code 11229, specific address not provided.
+When: 2026-12-14
+
+Details: Resident observed rats in the garbage area of the block.",gemini
+d022,llm,o098,o098;o148,o149;o148;o473;o168;o098;o070;o537;o304;o095;o298;o524;o131;o254;o281;o483,,done,False,1,6:00 AM,"Construction noise complaint
+
+What: Resident reports construction drilling occurring at 6:00 AM on a Sunday.
+Where: Zip code 11211; specific address not provided.
+When: 2026-12-14
+
+Details: Resident states construction drilling is taking place at 6:00 AM on a Sunday.",gemini
+d023,llm,o056,o056;o185,o056;o071;o185;o529;o030;o489;o240;o473;o272;o116;o256;o126;o028;o207;o147,,done,False,0,,"Broken elevator in building
+
+What: The resident reports that the only elevator in their building is broken.
+Where: not provided, Zip Code: 10025
+When: 2026-12-14
+
+Details: The resident states there is only one elevator in the building and it is currently broken.",gemini
+d024,llm,o123,o123;o446,o123;o346;o196;o343;o235;o047;o446;o486;o236;o229;o488;o374;o353;o154;o226,,done,False,0,,"Public drinking and littering in park
+
+What: Individuals are consuming alcohol in a park and leaving behind bottles.
+Where: not provided (Zip: 11104)
+When: 2026-12-14
+
+Details: The resident reports that multiple people are drinking alcohol in the park and leaving bottles behind.",gemini
+d025,llm,o213,o213;o111;o373,o309;o373;o329;o279;o378;o111;o287;o026;o466;o252;o506;o397;o213;o470;o504,,done,False,0,,"Traffic signal not working
+
+What: The traffic light at the intersection is completely dark.
+Where: not provided, 10456
+When: 2026-12-14
+
+Details: The resident reports that the traffic light at the intersection is completely dark.",gemini
+d026,llm,o372,o372;o164;o173,o372;o164;o210;o352;o227;o498;o567;o124;o173;o499;o189;o467;o218;o249;o403,,done,False,0,,"Sewer odor reported from outdoor drain
+
+What: The resident reports a sewer smell coming from a drain outside.
+Where: Zip code 11226; specific address not provided.
+When: 2026-12-14
+
+Details: The resident notes a sewer smell originating from an outdoor drain.",gemini
+d027,llm,o038,o038;o041;o551,o513;o190;o038;o183;o454;o120;o551;o041;o578;o336;o469;o487;o512;o259;o015,,done,False,0,,"Vehicle blocking bike lane
+
+What: A food truck is idling and blocking the bike lane.
+Where: not provided, 10003
+When: 2026-12-14
+
+Details: The resident reports a food truck is idling and obstructing a bike lane.",gemini
+d028,llm,o035,o035,o035;o087;o234;o553;o311;o132;o459;o341;o063;o164;o009;o074;o088;o521;o016,,done,False,0,,"Snow or Ice on Sidewalk
+
+What: The sidewalk has not been cleared of snow and has turned to ice.
+Where: Zip code 11234, exact address not provided.
+When: 2026-12-14
+
+Details: The resident reports that snow has not been cleared from the sidewalk and has since frozen into ice.",gemini
+d029,llm,o480,o480;o299,o480;o303;o363;o257;o291;o224;o320;o118;o230;o299;o087;o289;o352;o050;o013,,done,False,0,,"Dead animal on road
+
+What: A dead deer is lying on the shoulder of the road.
+Where: not provided, Zip: 10314
+When: 2026-12-14
+
+Details: The resident reported a dead deer on the shoulder of the road.",gemini
+d030,llm,o164,o164;o227,o164;o227;o352;o249;o553;o499;o107;o189;o132;o003;o015;o106;o035;o564;o087,,done,True,0,,"Clogged catch basin and street flooding
+
+What: The resident reports that the street is flooded following rain and the drain appears to be blocked.
+Where: Zip code 11368; specific address not provided.
+When: Reported on 2026-12-14.
+
+Details: The resident states the drain is blocked and there is water flooding on the street after rain.",gemini
+d031,llm,o043,o043;o414;o229,o024;o248;o043;o109;o027;o347;o416;o272;o521;o414;o169;o396;o183;o229;o582,,done,False,0,,"Graffiti reported on mailbox and wall
+
+What: Graffiti tags have been painted on a mailbox and a wall.
+Where: Zip code 11201; specific address not provided.
+When: 2026-12-14
+
+Details: The resident reports that someone has painted tags on a mailbox and a wall.",gemini
+d032,llm,o016,o016,o190;o132;o009;o183;o578;o016;o553;o469;o414;o410;o536;o521;o259;o288;o106,,done,False,0,,"Homeless tents blocking sidewalk
+
+What: The resident reports that homeless tents are blocking the sidewalk.
+Where: Zip code 10001; specific address not provided.
+When: 2026-12-14
+
+Details: The resident states that tents are obstructing pedestrian access on the sidewalk.",gemini
+d033,llm,o325,o325;o494,o325;o309;o494;o562;o026;o321;o252;o329;o504;o279;o373;o361;o506;o269;o497,,done,True,0,,"Faded lane markings
+
+What: The lane markings on the avenue are faded and invisible at night.
+Where: not provided, 11215
+When: 2026-12-14
+
+Details: The resident reports that lane markings are faded and difficult to see during nighttime hours.",gemini
+d034,llm,,o192;o510;o518,o192;o510;o518;o531;o090;o144;o142;o477;o293;o334;o051;o178;o359;o557;o584,not_in_catalog,no_fit,False,0,,"Taxi driver complaint regarding distracted driving
+
+What: The passenger reports that the taxi driver was using their phone during the ride and nearly caused a crash.
+Where: Zip code 10462
+When: 2026-12-14
+
+Details: The passenger states the driver was on their phone for the duration of the ride and almost crashed. No specific vehicle information provided.",gemini
+d035,llm,o008,o008;o031;o049,o008;o002;o337;o232;o072;o077;o083;o031;o124;o101;o367;o464;o049;o558;o519,,done,False,0,,"No hot water in apartment
+
+What: The resident reports that there is no hot water in their apartment only.
+Where: Zip code 11207; specific address not provided.
+When: 2026-12-14
+
+Details: The resident states that the lack of hot water is isolated to their specific apartment.",gemini
+d036,llm,o084,o084;o050;o106,o050;o106;o269;o221;o331;o197;o535;o349;o410;o414;o153;o084;o088;o536;o080,,done,False,0,,"Damaged tree branch hanging over bus stop
+
+What: A tree branch is hanging by a thread over a bus stop.
+Where: Zip code 11432; exact address not provided.
+When: 2026-12-14
+
+Details: The resident reports a tree branch is hanging by a thread over a bus stop location.",gemini
+d037,llm,,,o077;o138;o467;o053;o386;o441;o210;o372;o244;o568;o437;o444;o525;o002;o008,emergency,emergency,False,-1,,,
+d038,llm,,o569;o259;o235,o569;o259;o235;o279;o300;o329;o136;o014;o115;o571;o287;o568;o271;o282;o361,not_in_catalog,no_fit,False,0,,"Inquiry regarding concert ticket purchase
+
+What: The resident is asking where to purchase concert tickets for Saturday.
+Where: not provided
+When: not provided
+
+Details: The resident is seeking information on how to buy concert tickets for an upcoming Saturday.",gemini
+d039,llm,,o256;o317;o282,o256;o317;o282;o448;o337;o031;o416;o189;o463;o571;o072;o249;o415;o227;o174,not_in_catalog,no_fit,False,0,,"Inquiry regarding online water bill payment
+
+What: Resident is asking for instructions on how to pay their water bill online.
+Where: not provided
+When: 2026-12-14
+
+Details: The resident is seeking information on the online payment process for their water bill.",gemini
+d040,llm,,,o501;o393;o344;o528;o155;o506;o279;o242;o318;o578;o119;o273;o152;o458;o169,emergency,emergency,False,-1,,,gemini
+d001,llm_followup,o001,o001;o025;o091,o025;o001;o091;o006;o014;o286;o034;o314;o005;o187;o102;o487;o217;o082;o516,,done,False,1,3:00 AM,"Noise - Residential / Loud Music/Party
+
+What: Neighbor playing loud music
+Where: not provided, Zip: 11229
+When: 2026-12-14 at 3:00 AM
+
+Details: Resident reports loud music coming from a neighbor's residence at 3:00 AM, preventing sleep.",gemini
+d002,llm_followup,o013,o013;o156;o490,o013;o156;o054;o403;o121;o490;o093;o125;o078;o288;o164;o120;o237;o275;o311,,done,True,0,,"Pothole in street
+
+What: A pothole approximately one foot wide in the middle of the street.
+Where: Zip code 10466; specific address not provided.
+When: 2026-12-14
+
+Details: The resident reports a pothole in the middle of the street measuring about a foot wide.",gemini
+d003,llm_followup,o002,o002;o558;o128,o232;o002;o008;o337;o072;o473;o104;o519;o083;o255;o077;o128;o558;o124;o101,,done,False,0,,"No heat in entire building
+
+What: The resident reports that there is no heat in the entire building.
+Where: Zip code 11226; specific address not provided.
+When: Since yesterday, reported on 2026-12-14.
+
+Details: The resident states the entire building has been without heat since yesterday.",gemini
+d004,llm_followup,o007,o007;o015,o007;o003;o260;o004;o044;o009;o528;o137;o017;o256;o110;o023;o015;o387;o038,,done,False,0,,"Blocked Driveway
+
+What: A vehicle is parked in front of a private garage, preventing the resident from exiting.
+Where: not provided, 11368
+When: 2026-12-14
+
+Details: The resident reports that a car is blocking their garage access.",gemini
+d005,llm_followup,o096,o096;o012;o022,o481;o237;o175;o059;o265;o450;o188;o288;o096;o108;o012;o068;o247;o141;o022,,done,True,0,,"Trash bags piled on corner
+
+What: Bags of trash have been piled on the corner for several days.
+Where: Zip code 10003 (exact address not provided)
+When: Reported on 2026-12-14
+
+Details: Resident reports trash bags have been sitting on the corner for days.",gemini
+d006,llm_followup,o378,o378;o466;o026,o504;o564;o378;o397;o373;o252;o026;o425;o351;o503;o345;o466;o562;o329;o269,,done,False,0,,"Street Light Cycling
+
+What: A street light is flickering on and off throughout the night.
+Where: Corner location, zip code 11234
+When: Reported as occurring for one week as of 2026-12-14
+
+Details: The resident reports the street light is cycling on and off like a disco. No specific address provided.",gemini
+d007,llm_followup,o003,o003,o003;o218;o157;o399;o195;o452;o015;o330;o007;o183;o044;o107;o553;o106;o513,,done,False,0,,"Illegal Parking / Blocked Hydrant
+
+What: A vehicle is parked in front of a fire hydrant.
+Where: Zip code 10025, exact address not provided.
+When: 2026-12-14
+
+Details: The resident reports a car is blocking the fire hydrant on their block.",gemini
+d008,llm_followup,o011,o011,o011;o122;o019;o437;o083;o072;o101;o411;o025;o006;o188;o124;o100;o095;o061,,done,False,0,,"Pest infestation in apartment
+
+What: The resident reports a roach infestation in their apartment and states that the landlord has not taken action.
+Where: Zip code 11211, address not provided.
+When: Reported on 2026-12-14.
+
+Details: The resident indicates that roaches are present throughout the apartment.",gemini
+d009,llm_followup,o195,o195;o157;o218,o218;o157;o195;o003;o452;o164;o189;o249;o553;o330;o513;o227;o399;o352;o183,,done,False,0,,"Fire Hydrant Running Full
+
+What: A fire hydrant is open and spraying water across the street.
+Where: Zip code 10314, address not provided.
+When: 2026-12-14
+
+Details: The resident reports that a fire hydrant is open and spraying water across the street.",gemini
+d010,llm_followup,o050,o050;o088;o106,o106;o269;o050;o221;o331;o153;o197;o080;o164;o084;o088;o199;o139;o266;o496,,done,False,0,,"Fallen tree branch on street
+
+What: A large tree branch has fallen onto the street following windy conditions.
+Where: Zip code 10456; specific address not provided.
+When: 2026-12-14
+
+Details: The resident reported that a large tree branch is on the street after the wind. No photo provided.",gemini
+d011,llm_followup,o022,o022;o544,o265;o022;o544;o481;o188;o175;o108;o450;o183;o288;o035;o469;o141;o491;o380,,done,True,0,,"Illegal Dumping Report
+
+What: A refrigerator and tires have been dumped on the sidewalk.
+Where: Zip code 11207; specific address not provided.
+When: 2026-12-14
+
+Details: The resident reported that a refrigerator and tires were dumped on the sidewalk. Photo check: not provided.",gemini
+d012,llm_followup,o043,o043;o316;o495,o229;o469;o259;o043;o183;o316;o414;o396;o248;o024;o325;o495;o536;o347;o380,,done,True,0,,"Graffiti on store property
+
+What: Graffiti reported on the side of a store.
+Where: Zip code 11104; specific address not provided.
+When: 2026-12-14
+
+Details: The resident reports graffiti on the side of their store. No photo provided.",gemini
+d013,llm_followup,o089,o089;o027;o042,o027;o089;o267;o042;o037;o448;o249;o019;o218;o024;o233;o189;o124;o174;o405,,done,True,0,,"Water leak and ceiling damage
+
+What: Water is dripping from the ceiling and paint is peeling off.
+Where: Address not provided, Zip code 10462
+When: 2026-12-14
+
+Details: Resident reports water dripping from the ceiling and paint coming off. No photo provided.",gemini
+d014,llm_followup,o103,o103;o279;o278,o279;o506;o329;o373;o103;o253;o278;o361;o111;o408;o331;o497;o026;o302;o184,,done,False,0,,"Pedestrian walk signal not working
+
+What: The walk sign at the crosswalk does not light up.
+Where: not provided (Zip: 11201)
+When: 2026-12-14
+
+Details: The resident reports that the pedestrian walk signal at the crosswalk is not illuminating.",gemini
+d015,llm_followup,o023,o023;o513,o023;o044;o015;o183;o009;o193;o003;o120;o107;o007;o190;o021;o038;o106;o513,,done,True,0,,"Illegal Parking / Double Parked Blocking Traffic
+
+What: Trucks are double parked and blocking the entire street.
+Where: Zip code 10001, address not provided.
+When: 2026-12-14
+
+Details: The resident reports that trucks are double parked and blocking the flow of traffic on the street.",gemini
+d016,llm_followup,o198,o198,o025;o006;o198;o091;o528;o437;o098;o102;o030;o307;o066;o085;o001;o210;o014,,done,False,0,,"Noise - Dog
+
+What: A dog has been barking for hours in the apartment next door.
+Where: not provided, 11215
+When: 2026-12-14
+
+Details: The resident reports that a dog in the neighboring apartment has been barking for several hours.",gemini
+d017,llm_followup,o063,o063;o311;o341,o341;o308;o242;o063;o559;o311;o132;o459;o521;o450;o190;o570;o578;o009;o469,,done,False,0,,"Broken Sidewalk
+
+What: The resident reports that the sidewalk is broken and presents a tripping hazard.
+Where: not provided, 11373
+When: 2026-12-14
+
+Details: The resident states the sidewalk is broken and dangerous for pedestrians.",gemini
+d018,llm_followup,o019,o019,o019;o427;o482;o049;o517;o572;o174;o474;o372;o124;o556;o011;o164;o114;o437,,done,False,0,,"Unsanitary Condition / Mold
+
+What: Resident reports mold growing in the bathroom.
+Where: Zip code 10031; specific address not provided.
+When: 2026-12-14
+
+Details: Resident states that mold in the bathroom keeps growing.",gemini
+d019,llm_followup,,o136;o166;o115,o136;o166;o115;o161;o059;o323;o112;o068;o188;o481;o436;o265;o160;o175;o158,,fallback,False,1,311,"311 report at ZIP 11432 (Nyc)
+
+What: not provided
+Where: ZIP 11432 (Nyc); exact address not provided
+When: Reported on 14 December 2026; when it started: not provided
+
+Details: Recycling pickup was missed on our street.",
+d020,llm_followup,o018,o018,o010;o018;o318;o393;o152;o528;o242;o248;o359;o192;o258;o119;o046;o344;o093,,done,False,0,,"Abandoned Derelict Vehicle
+
+What: An old vehicle with no license plates and smashed windows has been parked on the street for months.
+Where: not provided, 10466
+When: 2026-12-14
+
+Details: The resident reports the vehicle appears to be derelict due to the lack of plates and significant damage to the windows.",gemini
+d021,llm_followup,o094,o094;o039;o150,o094;o150;o122;o230;o039;o288;o011;o175;o188;o450;o096;o202;o105;o481;o327,,done,False,0,,"Rodent activity reported in garbage area
+
+What: Resident reports rats running around the garbage area of their block.
+Where: Zip code 11229, specific address not provided.
+When: 2026-12-14
+
+Details: Resident observed rats in the garbage area of the block.",gemini
+d022,llm_followup,o098,o098;o148,o149;o148;o473;o168;o098;o070;o537;o304;o095;o298;o524;o131;o254;o281;o483,,done,False,1,6:00 AM,"Construction noise complaint
+
+What: Resident reports construction drilling occurring at 6:00 AM on a Sunday.
+Where: Zip code 11211; specific address not provided.
+When: 2026-12-14
+
+Details: Resident states construction drilling is taking place at 6:00 AM on a Sunday.",gemini
+d023,llm_followup,o056,o056;o185,o056;o071;o185;o529;o030;o489;o240;o473;o272;o116;o256;o126;o028;o207;o147,,done,False,0,,"Broken elevator in building
+
+What: The resident reports that the only elevator in their building is broken.
+Where: not provided, Zip Code: 10025
+When: 2026-12-14
+
+Details: The resident states there is only one elevator in the building and it is currently broken.",gemini
+d024,llm_followup,o123,o123;o446,o123;o346;o196;o343;o235;o047;o446;o486;o236;o229;o488;o374;o353;o154;o226,,done,False,0,,"Public drinking and littering in park
+
+What: Individuals are consuming alcohol in a park and leaving behind bottles.
+Where: not provided (Zip: 11104)
+When: 2026-12-14
+
+Details: The resident reports that multiple people are drinking alcohol in the park and leaving bottles behind.",gemini
+d025,llm_followup,o213,o213;o111;o373,o309;o373;o329;o279;o378;o111;o287;o026;o466;o252;o506;o397;o213;o470;o504,,done,False,0,,"Traffic signal not working
+
+What: The traffic light at the intersection is completely dark.
+Where: not provided, 10456
+When: 2026-12-14
+
+Details: The resident reports that the traffic light at the intersection is completely dark.",gemini
+d026,llm_followup,o372,o372;o164;o173,o372;o164;o210;o352;o227;o498;o567;o124;o173;o499;o189;o467;o218;o249;o403,,done,False,0,,"Sewer odor reported from outdoor drain
+
+What: The resident reports a sewer smell coming from a drain outside.
+Where: Zip code 11226; specific address not provided.
+When: 2026-12-14
+
+Details: The resident notes a sewer smell originating from an outdoor drain.",gemini
+d027,llm_followup,o038,o038;o041;o551,o513;o190;o038;o183;o454;o120;o551;o041;o578;o336;o469;o487;o512;o259;o015,,done,False,0,,"Vehicle blocking bike lane
+
+What: A food truck is idling and blocking the bike lane.
+Where: not provided, 10003
+When: 2026-12-14
+
+Details: The resident reports a food truck is idling and obstructing a bike lane.",gemini
+d028,llm_followup,o035,o035,o035;o087;o234;o553;o311;o132;o459;o341;o063;o164;o009;o074;o088;o521;o016,,done,False,0,,"Snow or Ice on Sidewalk
+
+What: The sidewalk has not been cleared of snow and has turned to ice.
+Where: Zip code 11234, exact address not provided.
+When: 2026-12-14
+
+Details: The resident reports that snow has not been cleared from the sidewalk and has since frozen into ice.",gemini
+d029,llm_followup,o480,o480;o299,o480;o303;o363;o257;o291;o224;o320;o118;o230;o299;o087;o289;o352;o050;o013,,done,False,0,,"Dead animal on road
+
+What: A dead deer is lying on the shoulder of the road.
+Where: not provided, Zip: 10314
+When: 2026-12-14
+
+Details: The resident reported a dead deer on the shoulder of the road.",gemini
+d030,llm_followup,o164,o164;o227,o164;o227;o352;o249;o553;o499;o107;o189;o132;o003;o015;o106;o035;o564;o087,,done,True,0,,"Clogged catch basin and street flooding
+
+What: The resident reports that the street is flooded following rain and the drain appears to be blocked.
+Where: Zip code 11368; specific address not provided.
+When: Reported on 2026-12-14.
+
+Details: The resident states the drain is blocked and there is water flooding on the street after rain.",gemini
+d031,llm_followup,o043,o043;o414;o229,o024;o248;o043;o109;o027;o347;o416;o272;o521;o414;o169;o396;o183;o229;o582,,done,False,0,,"Graffiti reported on mailbox and wall
+
+What: Graffiti tags have been painted on a mailbox and a wall.
+Where: Zip code 11201; specific address not provided.
+When: 2026-12-14
+
+Details: The resident reports that someone has painted tags on a mailbox and a wall.",gemini
+d032,llm_followup,o016,o016,o190;o132;o009;o183;o578;o016;o553;o469;o414;o410;o536;o521;o259;o288;o106,,done,False,0,,"Homeless tents blocking sidewalk
+
+What: The resident reports that homeless tents are blocking the sidewalk.
+Where: Zip code 10001; specific address not provided.
+When: 2026-12-14
+
+Details: The resident states that tents are obstructing pedestrian access on the sidewalk.",gemini
+d033,llm_followup,o325,o325;o494,o325;o309;o494;o562;o026;o321;o252;o329;o504;o279;o373;o361;o506;o269;o497,,done,True,0,,"Faded lane markings
+
+What: The lane markings on the avenue are faded and invisible at night.
+Where: not provided, 11215
+When: 2026-12-14
+
+Details: The resident reports that lane markings are faded and difficult to see during nighttime hours.",gemini
+d034,llm_followup,,o192;o510;o518,o192;o510;o518;o531;o090;o144;o142;o477;o293;o334;o051;o178;o359;o557;o584,not_in_catalog,no_fit,False,0,,"Taxi driver complaint regarding distracted driving
+
+What: The passenger reports that the taxi driver was using their phone during the ride and nearly caused a crash.
+Where: Zip code 10462
+When: 2026-12-14
+
+Details: The passenger states the driver was on their phone for the duration of the ride and almost crashed. No specific vehicle information provided.",gemini
+d035,llm_followup,o008,o008;o031;o049,o008;o002;o337;o232;o072;o077;o083;o031;o124;o101;o367;o464;o049;o558;o519,,done,False,0,,"No hot water in apartment
+
+What: The resident reports that there is no hot water in their apartment only.
+Where: Zip code 11207; specific address not provided.
+When: 2026-12-14
+
+Details: The resident states that the lack of hot water is isolated to their specific apartment.",gemini
+d036,llm_followup,o084,o084;o050;o106,o050;o106;o269;o221;o331;o197;o535;o349;o410;o414;o153;o084;o088;o536;o080,,done,False,0,,"Damaged tree branch hanging over bus stop
+
+What: A tree branch is hanging by a thread over a bus stop.
+Where: Zip code 11432; exact address not provided.
+When: 2026-12-14
+
+Details: The resident reports a tree branch is hanging by a thread over a bus stop location.",gemini
+d037,llm_followup,,,o077;o138;o467;o053;o386;o441;o210;o372;o244;o568;o437;o444;o525;o002;o008,emergency,emergency,False,-1,,,
+d038,llm_followup,,o569;o259;o235,o569;o259;o235;o279;o300;o329;o136;o014;o115;o571;o287;o568;o271;o282;o361,not_in_catalog,no_fit,False,0,,"Inquiry regarding concert ticket purchase
+
+What: The resident is asking where to purchase concert tickets for Saturday.
+Where: not provided
+When: not provided
+
+Details: The resident is seeking information on how to buy concert tickets for an upcoming Saturday.",gemini
+d039,llm_followup,,o256;o317;o282,o256;o317;o282;o448;o337;o031;o416;o189;o463;o571;o072;o249;o415;o227;o174,not_in_catalog,no_fit,False,0,,"Inquiry regarding online water bill payment
+
+What: Resident is asking for instructions on how to pay their water bill online.
+Where: not provided
+When: 2026-12-14
+
+Details: The resident is seeking information on the online payment process for their water bill.",gemini
+d040,llm_followup,,,o501;o393;o344;o528;o155;o506;o279;o242;o318;o578;o119;o273;o152;o458;o169,emergency,emergency,False,-1,,,gemini

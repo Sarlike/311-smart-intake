@@ -58,6 +58,9 @@ def parse_pick(raw: dict, allowed_ids: set[str]) -> Pick:
     option_id = raw.get("option_id")
     option_id = str(option_id) if option_id not in (None, "", "null") else None
     reason = raw.get("no_fit_reason") or None
+    guesses = [str(i) for i in (raw.get("runner_up_ids") or []) if str(i) in allowed_ids]
+    if option_id is None and reason is None and raw.get("follow_up_question") and guesses:
+        option_id = guesses[0]  # asked a question without a best guess: use its first candidate
     if option_id is not None and option_id not in allowed_ids:
         raise InvalidLLMOutput("option not in shortlist")
     if option_id is None and reason not in NO_FIT_REASONS:

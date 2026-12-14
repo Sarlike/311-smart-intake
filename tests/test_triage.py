@@ -201,3 +201,18 @@ def test_retry_tells_llm_what_was_wrong():
     assert "previous answer was invalid" not in fake.calls[0][0]
     assert "previous answer was invalid" in fake.calls[1][0]
     assert "no option and no valid reason" in fake.calls[1][0]
+
+
+def test_followup_without_best_guess_uses_first_runner_up():
+    raw = pick(option_id=None, confident=False, question="Paper or metal?",
+               choices=["Paper", "Metal"], runner_ups=[ALLOWED[3], ALLOWED[4]])
+    parsed = parse_pick(raw, set(ALLOWED))
+    assert parsed.option_id == ALLOWED[3] and parsed.runner_up_ids == [ALLOWED[4]]
+    assert not parsed.confident and parsed.question == "Paper or metal?"
+
+
+def test_prompt_asks_for_best_guess_and_sparing_no_fit():
+    from intake.prompts import SYSTEM
+
+    assert "best current guess" in SYSTEM
+    assert "only when no shortlisted option is even roughly right" in SYSTEM

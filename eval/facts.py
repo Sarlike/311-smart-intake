@@ -27,9 +27,10 @@ _ABBREV = {
 
 
 def _norm(text: str) -> str:
-    text = text.lower().replace("a.m.", "am").replace("p.m.", "pm")
+    text = re.sub(r"\b([ap])\.m\b\.?", r"\1m", text.lower())
     text = re.sub(r"[^a-z0-9:\- ]", " ", text)
     text = re.sub(r"(\d)\s+(am|pm)\b", r"\1\2", text)
+    text = re.sub(r"\b(\d{1,2}):00(am|pm)\b", r"\1\2", text)
     words = [_ABBREV.get(w, w) for w in text.split()]
     return " ".join(words)
 
@@ -50,6 +51,8 @@ def unsupported_details(report_text: str, sources: list[str]) -> list[str]:
     haystack = " " + _norm(" ".join(sources)) + " "
     out: list[str] = []
     for detail in candidates(report_text):
+        if detail == "311":
+            continue
         needle = _norm(detail)
         if not re.search(rf"(?<![\w]){re.escape(needle)}(?![\w])", haystack) and detail not in out:
             out.append(detail)

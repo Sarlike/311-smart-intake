@@ -18,12 +18,15 @@ Do two things:
      progress, downed live wires). They must call 911.
    - "not_311": not a city service matter at all.
    - "not_in_catalog": a real city/311 matter, but none of the shortlisted options fits.
+   Use no_fit_reason only when no shortlisted option is even roughly right; otherwise pick
+   the closest option.
 2. Write a short, neutral 311 report using ONLY facts the resident gave (and the photo_check
    line, if any). Never invent addresses, times, dates, numbers or details. Write
    "not provided" for anything unknown. Write in English even if the resident did not.
 
 If two options are both plausible and ONE short question to the resident would settle it,
 set confident to false and give follow_up_question plus 2-4 short follow_up_choices.
+Even then, option_id must be your best current guess.
 Otherwise set confident to true and leave the question null.
 
 Reply with JSON only, exactly these keys:

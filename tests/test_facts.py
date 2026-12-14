@@ -28,3 +28,12 @@ def test_not_provided_and_dates_from_sources_ok():
 def test_invented_time_and_date_flagged():
     flagged = unsupported_details("Started on December 3 at 10:30 pm.", ["loud music"])
     assert "December 3" in flagged and "10:30 pm" in flagged
+
+
+def test_time_formats_match():
+    assert unsupported_details("Music until 3:00 AM.", ["loud music at 3am"]) == []
+    assert unsupported_details("Started 6:00 a.m.", ["drilling at 6 am"]) == []
+
+
+def test_311_itself_is_not_a_detail():
+    assert unsupported_details("Filed with 311 by a resident.", ["pothole"]) == []
